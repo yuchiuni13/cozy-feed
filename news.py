@@ -27,10 +27,12 @@ FEEDS = {
               ["海外ドラマ 配信開始", "海外ドラマ 新シーズン", "海外ドラマ (ミステリー OR 刑事 OR SF)", "洋画 公開日"]],
     "local": [("", None, gnews(q)) for q in
               ["静岡市 イベント", "静岡市 オープン", "静岡県 天気", "静岡 (通行止め OR 運休)", "静岡 防災"]],
+        "stationery": [("", None, gnews(q)) for q in
+                   ["文房具 新商品", "文具 限定 発売", "手帳 新作"]],
 }
 ADULT = ["エロ", "R18", "R-18", "18禁", "成人向け", "アダルト"]
 HEAVY = ["死亡", "死去", "死傷", "遺体", "逮捕", "事件", "事故", "殺", "容疑", "はねられ", "詐欺"]
-BLOCK = {"game": ADULT, "drama": ADULT, "local": HEAVY}
+BLOCK = {"game": ADULT, "drama": ADULT, "local": HEAVY, "stationery": ADULT}
 TAGS = {"sale": ["セール", "値下げ", "割引", "OFF", "オフ", "最安", "無料配布"],
         "indie": ["インディー", "インディ", "個人開発"]}
 
