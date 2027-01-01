@@ -17,16 +17,16 @@ def gnews(query):
 FEEDS = {
     "game": [
         ("AUTOMATON", "https://automaton-media.com/feed/", gnews("site:automaton-media.com")),
-        ("電ファミニコゲーマー", "https://news.denfamicogamer.jp/feed", gnews("site:news.denfamicogamer.jp")),
+        ("電ファミニコゲーマー", "https://news.denfamicogamer.jp/feed", gnews("電ファミニコゲーマー")),
         ("電撃オンライン", None, gnews("site:dengekionline.com")),
         ("ファミ通", None, gnews("site:famitsu.com")),
         ("", None, gnews("ゲーム セール")),
         ("", None, gnews("インディーゲーム 新作")),
     ],
     "drama": [("", None, gnews(q)) for q in
-              ["海外ドラマ 配信開始", "海外ドラマ 新シーズン", "海外ドラマ ミステリー OR 刑事 OR SF", "洋画 公開日"]],
+              ["海外ドラマ 配信開始", "海外ドラマ 新シーズン", "海外ドラマ (ミステリー OR 刑事 OR SF)", "洋画 公開日"]],
     "local": [("", None, gnews(q)) for q in
-              ["静岡市 イベント", "静岡市 オープン", "静岡県 天気", "静岡 通行止め OR 運休", "静岡 防災"]],
+              ["静岡市 イベント", "静岡市 オープン", "静岡県 天気", "静岡 (通行止め OR 運休)", "静岡 防災"]],
 }
 ADULT = ["エロ", "R18", "R-18", "18禁", "成人向け", "アダルト"]
 HEAVY = ["死亡", "死去", "死傷", "遺体", "逮捕", "事件", "事故", "殺", "容疑", "はねられ", "詐欺"]
@@ -96,7 +96,8 @@ def main():
         for item in old.get(genre, []) + found:
             k = key(item["title"])
             age = now - datetime.fromisoformat(item["published_at"])
-            if k in seen or age > timedelta(days=7) or any(w in item["title"] for w in BLOCK[genre]):
+            if k in seen or age > timedelta(days=7) or any(w in item["title"] for w in BLOCK[genre]) \
+                    or (genre == "drama" and item["source"] == "アットエス"):  # 地元紙の混入を除く
                 continue
             seen.add(k)
             if genre == "game":
