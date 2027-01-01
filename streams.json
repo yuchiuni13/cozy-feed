@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:48:01+09:00",
+  "updated_at": "2027-01-01T20:44:05+09:00",
   "failed": [],
   "channels": [
     {
@@ -120,14 +120,14 @@
       "channel_id": "UC2GuoutVyegg6PUK88lLpjw",
       "handle": "@norunine",
       "name": "兄者弟者",
-      "live": null,
+      "live": {
+        "status": "live",
+        "title": "#1【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
+        "url": "https://www.youtube.com/watch?v=UUCpku1EoO0",
+        "started_at": "2027-01-01T20:00:09+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/UUCpku1EoO0/mqdefault.jpg"
+      },
       "upcoming": [
-        {
-          "title": "#1【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
-          "url": "https://www.youtube.com/watch?v=UUCpku1EoO0",
-          "starts_at": "2027-01-01T20:00:00+09:00",
-          "thumbnail_url": "https://i.ytimg.com/vi/UUCpku1EoO0/mqdefault.jpg"
-        },
         {
           "title": "#6【Escape the Backrooms】バックルーム脱出ホラー【弟者,メロ,ちん】",
           "url": "https://www.youtube.com/watch?v=TC_bzgVU5ls",
@@ -260,7 +260,14 @@
       "handle": "@LayerQ",
       "name": "LayerQ - Indie Channel -",
       "live": null,
-      "upcoming": [],
+      "upcoming": [
+        {
+          "title": "【顔出し雑談】🌄新年のご挨拶🌄 メンバーシップも始まります！",
+          "url": "https://www.youtube.com/watch?v=XNZ5qFaBjNs",
+          "starts_at": "2027-01-01T22:00:00+09:00",
+          "thumbnail_url": "https://i.ytimg.com/vi/XNZ5qFaBjNs/mqdefault.jpg"
+        }
+      ],
       "videos": [
         {
           "video_id": "PlsupY1_IC0",
