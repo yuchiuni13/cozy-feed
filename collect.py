@@ -76,6 +76,10 @@ def main():
                 channels.append(old)
     if len(failed) == len(HANDLES):
         raise SystemExit("全チャンネルの取得に失敗。APIキーを確認してね")
+    for c in channels:  # サムネ画像のURLを付ける
+        for v in c["videos"] + c["upcoming"] + ([c["live"]] if c["live"] else []):
+            vid = v["url"].split("v=")[-1]
+            v["thumbnail_url"] = f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg"
     data = {"updated_at": datetime.now(JST).isoformat(timespec="seconds"),
             "failed": failed, "channels": channels}
     with open(OUT, "w", encoding="utf-8") as f:
