@@ -1,6 +1,8 @@
 {
- "updated_at": "2027-01-01T22:56:46+09:00",
- "failed": [],
+ "updated_at": "2027-01-01T23:50:52+09:00",
+ "failed": [
+  "drama"
+ ],
  "genres": {
   "game": [
    {
@@ -47,6 +49,13 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lZkZMalQ4MlphZkpiT09ZMnZaTV84eGJzUEZEWjhkMlIweGltVkt2U21XbXl2WVkxd0JEQk5Yc0t2cnFZVnJ6My1iM3VHWGhTR3BCSUR0QWJXQQ?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-01T20:10:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像3/8＞【ウィズダフネ】《十大異形》討伐の先へ―第2部の構想とチーム作り《2周年インタビュー④》",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jMENhR3Vpc1ZzUzZ1SjB3TnRDOWozMUFXdmgtWFpXU21ITVM5MTFBOVFoampna2VieE5fYTc2eFhsOEZ2SmRtRmtqc3pwVlVMbGtqaC1JMDc2MDlHWVFmS0k0akN0SUlqTTFVYw?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-01T20:00:00+09:00",
     "tags": []
    },
    {
@@ -3621,6 +3630,12 @@
   ],
   "local": [
    {
+    "title": "Uターンラッシュに大雪と暴風 3日にかけ交通への影響続くおそれ #エキスパートトピ（松浦悠真） - エキスパート",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGQ1MHJjbWp6UVFfTWNzYmRkQ09FWDZ4cmw0elBNdUFURHNZZlp6ZGJxdHBOT00tTnQ3a3hvaFBKVWo0cnZQM0l6V0YzTGhwb2tQeERrYnFsVE5ZZklaVkZZM0t2cUw1UVlPbjFyemU3czhDZFBRekcxU1MyRG5qbzJCS050RVIx?oc=5",
+    "source": "Yahoo!ニュース",
+    "published_at": "2027-01-01T23:16:44+09:00"
+   },
+   {
     "title": "【静岡市グルメブログ】2026年によく読まれた記事BEST10！",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00ODlJa01iMWpfTEZhRG9vRlNCNndzZHdJT2lXVW40dm13cXNwTE9rZDVzSEJIQ1p6bHBobFB4NmFOcjE5WloySmRJNVgzRklNcWUtcA?oc=5",
     "source": "静岡市観光＆グルメブログ『みなと町でも桜は咲くら』",
@@ -4125,6 +4140,12 @@
     "published_at": "2026-12-31T19:30:00+09:00"
    },
    {
+    "title": "【富山県】1/1の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85WlJTVy1XMDhTYUdVYVFGM2xoMVFHeV9jVlEwZVVqWS1xbHdmTUt3MVVCV1Nlemt6eExDbU9uN1Q4NVVwNUh3WU0wSHZadw?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-31T19:30:00+09:00"
+   },
+   {
     "title": "経営者コミュニティ「AKEY会」、公式サイトから経営者イベントへの参加申し込みが可能に。AI時代のオフラインマーケティングを強化しポータルのデモ版の開発・検証",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0QjdwY0dDb3pPQ04xYmtIZnZvYWJreHhOWGx6Z2Nlb0I0MlVSZF9RdGNKOFJqM2lwVndjZ3pTZE9WSU9DNWRCYnNhM1dQUHVPSVMtaktDQTdQbndRZDdvWGZpMC1VeUl1UHZJMjFkS3BqREJqVW5GRHlFUQ?oc=5",
     "source": "産経ニュース",
@@ -4559,6 +4580,12 @@
    {
     "title": "【石川県】12/31の天気予報",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5teWxMMlhQcC1nZmlPNnctTTNlcHk5TzlBNnN2UUR4UVY2MzRWenc4b0xsaFluVkw5YXBxOGhmd2R3aWp6MzJjZ2NvWksydw?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-31T05:10:00+09:00"
+   },
+   {
+    "title": "【福井県】12/31の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SU2JEQUl1RDhXRDNELU05UGdtbzRERm1XcUkwdW45RXBQY3YtdzFPM2tSZERPcl9sSzFoazdvTHd3OXBLc04wdW9XbmJ5dw?oc=5",
     "source": "FNNプライムオンライン",
     "published_at": "2026-12-31T05:10:00+09:00"
    },

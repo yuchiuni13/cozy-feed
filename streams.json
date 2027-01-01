@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:56:46+09:00",
+  "updated_at": "2027-01-01T23:50:51+09:00",
   "failed": [],
   "channels": [
     {
@@ -253,15 +253,14 @@
       "channel_id": "UCBe8b4GRwN-rirmuqtRz7Vw",
       "handle": "@LayerQ",
       "name": "LayerQ - Indie Channel -",
-      "live": null,
-      "upcoming": [
-        {
-          "title": "MAP2に魂の再挑戦！ 2027年の明るい未来を成就させるための修行【Pogostuck: Rage With Your Friends 実況配信】",
-          "url": "https://www.youtube.com/watch?v=qo4Zz4UPHF4",
-          "starts_at": "2027-01-01T23:00:00+09:00",
-          "thumbnail_url": "https://i.ytimg.com/vi/qo4Zz4UPHF4/mqdefault.jpg"
-        }
-      ],
+      "live": {
+        "status": "live",
+        "title": "MAP2に魂の再挑戦！ 2027年の明るい未来を成就させるための修行【Pogostuck: Rage With Your Friends 実況配信】",
+        "url": "https://www.youtube.com/watch?v=qo4Zz4UPHF4",
+        "started_at": "2027-01-01T23:02:57+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/qo4Zz4UPHF4/mqdefault.jpg"
+      },
+      "upcoming": [],
       "videos": [
         {
           "video_id": "XNZ5qFaBjNs",
