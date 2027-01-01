@@ -1,16 +1,15 @@
 {
- "updated_at": "2027-01-02T03:47:45+09:00",
- "failed": [
-  "drama",
-  "game",
-  "local",
-  "stationery",
-  "ファミ通",
-  "電ファミニコゲーマー",
-  "電撃オンライン"
- ],
+ "updated_at": "2027-01-02T04:45:02+09:00",
+ "failed": [],
  "genres": {
   "game": [
+   {
+    "title": "画像ページ (7/7) PC版『ディアブロ』30周年。“ハクスラ”を浸透させた名作。多くのゲームファンが初体験のオンラインマルチプレイに激ハマりした【今日は何の日？】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnRlRvMHZUNy1EVmVjcmpuSjREUFlpNW9JcF8zMlAxOHV2OVFJT01ic2JGS2diaVA4Q08wcHpYUTJQbFVwNmFScXNVc21CUVFaLThmRHh0a1NDQWpuZTVpN041M1lJTDBXTXc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-02T03:21:31+09:00",
+    "tags": []
+   },
    {
     "title": "Switch2の中古も対象！ ゲオの「初売り 2027」は明日1月3日まで。終了迫る 「ぽこポケ」や「トモコレ わくわく生活」もお安く",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTmROS21BcmxyS1ZFZDVvdDBUdDhEUW1fQjVCN0l5RHhmY2Q5SXlFS01XSmZCNWcxOW5qRlkzMkdvY0ctR0wwX0FuSjhDSnpBX1J2Rkk4M3RRaUZ1d0pCTGpxRkdsZw?oc=5",
@@ -144,6 +143,15 @@
     "source": "電撃オンライン",
     "published_at": "2027-01-01T18:50:00+09:00",
     "tags": []
+   },
+   {
+    "title": "画像ページ (3/10) 【Kindleで実質半額】『おっさん剣聖』『僕ヤバ』『入間くん』『シグルイ』が50％ポイント還元【漫画セール情報】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6NFExRF80V0lVWkt0empieHBmYjFFWGFHNEhhUHg5WllhalV0SVVQeWZLR2phUzk4ZnFGRG1hb3R4M2ROSTFnZ2w5czFhQk5HelJiSXdDN200eVhkb3BSRmFuLWxUVW15c0E?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T18:13:27+09:00",
+    "tags": [
+     "sale"
+    ]
    },
    {
     "title": "【Kindleで実質半額】『おっさん剣聖』『僕ヤバ』『入間くん』『シグルイ』が50％ポイント還元【漫画セール情報】",
@@ -300,6 +308,13 @@
     "tags": []
    },
    {
+    "title": "アドベンチャーアイランド (Wii)のレビュー・評価・感想",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JdEJiQ2taUjl5S1BOTGlkLVBLRkpXVHQtbTJkcDc2VmpqR3QwSkVlUWFtTUQ5dF96NldVVTNOTE90X1V0a3FkbTFDa1UwZloxcnRzUGFBX3RxZEVL?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T15:00:00+09:00",
+    "tags": []
+   },
+   {
     "title": "【499円】『サイバーパンク2077』の設定資料集Kindle版が499円で買える日替わりセールが開催中。ナイトシティ",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZXRMZktCNjlVcEh3VFVXcmNrc0lzejVKZXVSRkRfQXU5V3pwRjUwSDVhUUp5VzNlcGo5UkZycWh0Q0Zqa2s4YS1wdF9iLUdVbkdhZXg0SllydnVRMTY2SFllYkEyNnpKVnlPRHNBc2d3QTl2dnlxUmFOOA?oc=5",
     "source": "ニコニコニュース",
@@ -348,6 +363,13 @@
    {
     "title": "アドベンチャーアイランド (Wii)の動画",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NT1pLc1ZXRXZlTnVBajZVcFhQQ1NrdUVmR3RjbldlTnNfS000bzFKN3RyS3hjS1hMNlRQakQ2aDJ2U2FBdnh3akw5b1lqd1UzaFRIVldLd1NnYzNWN1BmYUNReG4?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T13:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "ベルデセルバ戦記 〜翼の勲章〜 (PS3)の画像",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WQmNWeEk4cXA4WjN3anJyQ1NVLWgwSl9tcU5RUi1RcWNMSjBMNV91dzdhNXdHMUNQS2cxOGVNWThMYWxmb1o5UWVfbzZvNHJtVDloQ2p4NHVuejBCZmRhZUpBUFY?oc=5",
     "source": "ファミ通",
     "published_at": "2027-01-01T13:00:00+09:00",
     "tags": []
@@ -448,6 +470,15 @@
    {
     "title": "画像ページ (9/10) 【Kindleで実質半額】『おっさん剣聖』『僕ヤバ』『入間くん』『シグルイ』が50％ポイント還元【漫画セール情報】",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rRU01YUU0YlNlSWkzWDl3amFyV2hWMk8wUGhlRVNibXc3NVFBVEdCemNyVlJPNVY2OHlVUzQ4SW5meF9RQWNPZEFQeFU5OFpCVVpBZXZaV3JRa3lkRENaNTFXVGJNWmh5dXc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T11:30:00+09:00",
+    "tags": [
+     "sale"
+    ]
+   },
+   {
+    "title": "画像ページ (8/10) 【Kindleで実質半額】『おっさん剣聖』『僕ヤバ』『入間くん』『シグルイ』が50％ポイント還元【漫画セール情報】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBaVlvOWhIZnlHcTVmcEZ6ekVNNkRPc1pNbmI3N1RuQkQ2cmxPalVUbThmUkZwSlFBR054bXhnRjBRbE51THNoa08zLTZkTE5UZ0diUGNYOG8xemVsWlRnNzJLX0FKVkZ0MFE?oc=5",
     "source": "ファミ通",
     "published_at": "2027-01-01T11:30:00+09:00",
     "tags": [
@@ -2919,43 +2950,6 @@
     "source": "AUTOMATON",
     "published_at": "2026-12-28T10:59:11+09:00",
     "tags": []
-   },
-   {
-    "title": "注目の“誰もいなくなった東京”探索ゲーム『Tokyo Stories』ついに2027年発売へ。無期限延期から「再始動」経て、いよいよ出る",
-    "url": "https://automaton-media.com/articles/newsjp/20261228-487427/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-28T10:17:06+09:00",
-    "tags": []
-   },
-   {
-    "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
-    "url": "https://automaton-media.com/articles/newsjp/20261228-487419/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-28T01:00:08+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "画像ページ (46/89) “グラブルフェス2026”ナイトパーティーリポート。オーケストラアレンジの『キミとボクのミライ』や遠藤正明さんによる『ロボミの歌』、AKINOさんのサプライズ出演など、豪華過ぎる特別なパフォーマンスが満載",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KZkRfOWphdkl0WEVReVhyX0pMcTFWbldYSmpEX1JVMXZPT1h5dTUtUnZkX0JMTXc3MGpZTDJ0U3huUUVXdVl6dEdiaGZmV3htYktWVGpFUmk3aE80a0NtTG4zMUNGTm1Xc2c?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-27T21:10:28+09:00",
-    "tags": []
-   },
-   {
-    "title": "ゲームの「万人受けするかわからない、でも自分は好きすぎる要素」オブザイヤー。AUTOMATONライター陣が選ぶ、2026年屈指の“偏愛ポイント”",
-    "url": "https://automaton-media.com/articles/columnjp/20261227-487381/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-27T19:18:41+09:00",
-    "tags": []
-   },
-   {
-    "title": "『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年記念ライブは暖かかった。今週のゲーミング",
-    "url": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-27T18:24:51+09:00",
-    "tags": []
    }
   ],
   "drama": [
@@ -3658,6 +3652,12 @@
     "published_at": "2027-01-02T00:31:25+09:00"
    },
    {
+    "title": "静岡(静岡県)の過去の天気(実況天気・2027年01月01日)",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hZXViRFc5RWpYdVFEaVZzM25Ja2lEanAxNkx1NThBWnpQUzNKQlI2VWgtRTA3eDVGQTBnSU5hNWJEY2tzLVZtRXZOX2lUYkpvTktMNVB3Q2RTNGJ3YW1pTE9R?oc=5",
+    "source": "tenki.jp",
+    "published_at": "2027-01-02T00:29:19+09:00"
+   },
+   {
     "title": "静岡県の過去の雨雲レーダー(2027年01月01日)",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JNGszT28zNklYV1Bvd05iMnJyT0JVbEtMd05fVV93X3IyREx6WU5HS1JoZ0FMMHJzS29RX05RTTIySlNMTDZ3YTlNZmQ0bF9udkVHVEZYbw?oc=5",
     "source": "tenki.jp",
@@ -4132,6 +4132,12 @@
     "published_at": "2026-12-31T22:35:13+09:00"
    },
    {
+    "title": "ReViNa、2027年1月1日に掛川店をオープン",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0TEVFdUJFTVAxRzRKZ1IyQ3EwUkQ2Y1B2dEpKQl9oVzJhb29ITWM0ZjQybEdfZ085TWlmX0NqdWh5XzVUdE84?oc=5",
+    "source": "Dellows News",
+    "published_at": "2026-12-31T22:02:57+09:00"
+   },
+   {
     "title": "【富士市・富士宮市】「イオンタウン富士南」と「イオンモール富士宮」の初売り、福袋、営業時間、イベントについてまとめました。",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qZG1wc29TRER4SV9zVGthY3pBOEtTZUpfY1lZSzVjb3lNUnUxMXllM1RMbHZ4dW1BeXdQYm4zQkRGT0RVQXh3Um1LRjdacmM4b0twZFpUbzZDc0ZmbzRlMFE1RW55YzJDMzRWb2NGZw?oc=5",
     "source": "号外NET 富士市・富士宮市",
@@ -4322,6 +4328,12 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80eGZFaG1iQm1iQmlLNjNZckluLTdFa19LTEE0aWI1UDlFQlhSZER2STl5bjhtaEVsTDFPYkE1N2J1d3JVYUduYjlwSlFscXpjVEc0M2dlOXNVQmFkWEJ3U3I0RC1wbzNYTDI0VmE2bjNLeWNkTlRNc3FHRQ?oc=5",
     "source": "産経ニュース",
     "published_at": "2026-12-31T14:30:17+09:00"
+   },
+   {
+    "title": "AKEY会、直近50件のビジネスマッチング登録案件の分析レポート公開。営業・採用・FC加盟・マーケティング関連が74％",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BUjJjdmlsdUZyWFpYQThmOFFFQjZOY3BjZFprT1IzNUd2V0kycDFBZ29qQ2Z0S2hwRVM4NVRtUk1XdkhuTTFCdkxjR01JS0pISFlrQnc3TGMycGRjUlp1aFYwNGtVQQ?oc=5",
+    "source": "アットエス",
+    "published_at": "2026-12-31T14:30:00+09:00"
    },
    {
     "title": "＜年末年始に富士・御殿場ほか東部で開催 ＞ウィンターマーケットに映像×音楽の新感覚アトラクションも！子どもと行きたいファミリー向けイベント",
@@ -4654,6 +4666,12 @@
     "published_at": "2026-12-31T05:10:00+09:00"
    },
    {
+    "title": "【岡山県】12/31の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQQlZkc25lSXVjZ1JMNWV5bUFUTEhkWW5tUlY4dVBxc2hXM0dPZWhsV3QtMEl6OTlNcUlpOXhKZ21tanYyekVQMklpaXZJdw?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-31T05:10:00+09:00"
+   },
+   {
     "title": "プログラミング教材から独自作品作りに挑戦 静岡大浜松キャンパスで小学生科学教室",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40aGVNUXN2aDd5VFRxVlU1eUJZSElIeVZsOGIxRTRuWHBLeTN3NFNNdTlvRTZXUWFjN2VfSTNVU3kwck9oem1iODRheVVFQXgzbWx5TTRINUgzRE8yVXNsbS1xWEdSLU9Sa21n?oc=5",
     "source": "中日新聞Web",
@@ -4901,6 +4919,12 @@
    }
   ],
   "stationery": [
+   {
+    "title": "画像5 / 23＞新年のお守りに、スヌーピーの“ラッキーモチーフ”文具を。ホールマークから全48点の新コレクションが登場",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzeXV4cE9NSUJkdUc1REdqaXJIRU5Gb0laZU04eFdwVGxhRGk3b1hVeEZJLTMyUEk2OHVuQmlSMEpjMk5iMmFBal81TGZ5QmxYQzFIRDBXRGo5a3RvcEVBc0szd3NNVlpNYkFyX0J3?oc=5",
+    "source": "ウォーカープラス",
+    "published_at": "2027-01-02T03:42:36+09:00"
+   },
    {
     "title": "＜画像6 / 10＞縁起カラーで勢ぞろい！ロフト黄色い雑貨シリーズ「ロフコレ」",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3QlpkcEIwX3h3UG5iTHZKeERWbFZqY1VJbDVvOERxcjNoMHBSbEVta3FwRzZFY1N6eUh3NmdlVDBRbVg1WFhMdVlWZkpDRWp3cmhaQkYtVmtBZXFGMW1RUjRCbHJJcEdHZm40?oc=5",
