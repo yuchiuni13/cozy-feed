@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:47:57+09:00",
+  "updated_at": "2027-01-01T17:52:31+09:00",
   "failed": [],
   "channels": [
     {
@@ -9,6 +9,14 @@
       "live": null,
       "upcoming": [],
       "videos": [
+        {
+          "video_id": "ScV7RsiDNgg",
+          "title": "SANNINSHOWのやらかし集【2026年まとめ】 #shorts",
+          "url": "https://www.youtube.com/watch?v=ScV7RsiDNgg",
+          "published_at": "2027-01-01T17:30:32+09:00",
+          "kind": "video",
+          "thumbnail_url": "https://i.ytimg.com/vi/ScV7RsiDNgg/mqdefault.jpg"
+        },
         {
           "video_id": "kvo96y9O2Bc",
           "title": "#14【くっちゃべり】2026年12月30日【雑談】",
@@ -48,14 +56,6 @@
           "published_at": "2026-12-31T17:30:32+09:00",
           "kind": "video",
           "thumbnail_url": "https://i.ytimg.com/vi/Fh7He7z7V1E/mqdefault.jpg"
-        },
-        {
-          "video_id": "iE1gnc2C-TM",
-          "title": "#2 クリアしちゃいますか！！【BIOHAZARD RE:4/エイダ編】END",
-          "url": "https://www.youtube.com/watch?v=iE1gnc2C-TM",
-          "published_at": "2026-12-31T02:57:27+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/iE1gnc2C-TM/mqdefault.jpg"
         }
       ]
     },
