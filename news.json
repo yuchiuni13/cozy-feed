@@ -1,6 +1,14 @@
 {
- "updated_at": "2027-01-02T02:37:38+09:00",
- "failed": [],
+ "updated_at": "2027-01-02T03:47:45+09:00",
+ "failed": [
+  "drama",
+  "game",
+  "local",
+  "stationery",
+  "ファミ通",
+  "電ファミニコゲーマー",
+  "電撃オンライン"
+ ],
  "genres": {
   "game": [
    {
@@ -103,6 +111,13 @@
     "tags": []
    },
    {
+    "title": "ゲーム好きなら知っときたい。AUTOMATONライター陣が密かに推す「2027年期待の新作ゲーム」14選",
+    "url": "https://automaton-media.com/articles/columnjp/20270101-488095/",
+    "source": "AUTOMATON",
+    "published_at": "2027-01-01T19:01:20+09:00",
+    "tags": []
+   },
+   {
     "title": "4月放送アニメ『放課後のアイドルには秘密がある』藍色インパルスの新ビジュアル＆ED一部公開",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SUFlpdlJtZjJKTzJfcy1fME85NVlvR0hLTVlLNTdBYjlXSTNaSXpDeHdiZmM3cEFVSnFUWW40TkxBVkVlblNiSkhHbWRvUnFwZHVMc3RoMG9Idw?oc=5",
     "source": "電撃オンライン",
@@ -138,6 +153,13 @@
     "tags": [
      "sale"
     ]
+   },
+   {
+    "title": "『エルデンリング』実写映画版の監督、ゲームが好きすぎてキャスト陣を集め「実演プレイ会」していた。7周遊んだ強火ファン、まずは“原作の布教”から",
+    "url": "https://automaton-media.com/articles/newsjp/20270101-488088/",
+    "source": "AUTOMATON",
+    "published_at": "2027-01-01T17:33:05+09:00",
+    "tags": []
    },
    {
     "title": "記事一覧 - 電撃PlayStation",
@@ -252,6 +274,13 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yd09nbkhUa2xmTjEwdVVKTGxhUnVnZE4yU09MVVBlZktySnJOUzJlcTdmeDNMMnVmclhpTUg1RmFmOWFfN05zSUp6aERiS0YyWlFsaXQtRzE0dw?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-01T15:45:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "2026年のAUTOMATONで「特に読まれた新作ゲーム記事」紹介。逆立ちイライラ登山に最大50人そり遊びマルチ、年末年始に遊べる21作品",
+    "url": "https://automaton-media.com/articles/newsjp/20270101-487624/",
+    "source": "AUTOMATON",
+    "published_at": "2027-01-01T15:35:28+09:00",
     "tags": []
    },
    {
@@ -2926,27 +2955,6 @@
     "url": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
     "source": "AUTOMATON",
     "published_at": "2026-12-27T18:24:51+09:00",
-    "tags": []
-   },
-   {
-    "title": "『白銀の城』の真面目系アシスタント「アシュリー」の“隠しボイス”が複数確認され話題に。ゆかりのスポット訪問で明かされる想い",
-    "url": "https://automaton-media.com/articles/newsjp/20261227-487373/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-27T16:47:19+09:00",
-    "tags": []
-   },
-   {
-    "title": "『アイドルマスター ミリオンライブ！ シアターデイズ（ミリシタ）』いきなり緊急メンテ実施。現在も継続中、終了時刻は未定",
-    "url": "https://automaton-media.com/articles/newsjp/20261227-487367/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-27T15:48:03+09:00",
-    "tags": []
-   },
-   {
-    "title": "『勝利の女神：NIKKE』公式PCランチャーが「管理外のドメイン」につながる現象発生、運営はさっそく調査対応へ。現時点では、セキュリティ上の脅威は確認されず",
-    "url": "https://automaton-media.com/articles/newsjp/20261227-487361/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-27T15:23:36+09:00",
     "tags": []
    }
   ],
