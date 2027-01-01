@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:46:25+09:00",
+  "updated_at": "2027-01-02T02:37:37+09:00",
   "failed": [],
   "channels": [
     {
@@ -253,15 +253,17 @@
       "channel_id": "UCBe8b4GRwN-rirmuqtRz7Vw",
       "handle": "@LayerQ",
       "name": "LayerQ - Indie Channel -",
-      "live": {
-        "status": "live",
-        "title": "MAP2に魂の再挑戦！ 2027年の明るい未来を成就させるための修行【Pogostuck: Rage With Your Friends 実況配信】",
-        "url": "https://www.youtube.com/watch?v=qo4Zz4UPHF4",
-        "started_at": "2027-01-01T23:02:57+09:00",
-        "thumbnail_url": "https://i.ytimg.com/vi/qo4Zz4UPHF4/mqdefault.jpg"
-      },
+      "live": null,
       "upcoming": [],
       "videos": [
+        {
+          "video_id": "qo4Zz4UPHF4",
+          "title": "MAP2に魂の再挑戦！ 2027年の明るい未来を成就させるための修行【Pogostuck: Rage With Your Friends 実況配信】",
+          "url": "https://www.youtube.com/watch?v=qo4Zz4UPHF4",
+          "published_at": "2027-01-02T02:35:54+09:00",
+          "kind": "archive",
+          "thumbnail_url": "https://i.ytimg.com/vi/qo4Zz4UPHF4/mqdefault.jpg"
+        },
         {
           "video_id": "XNZ5qFaBjNs",
           "title": "【顔出し雑談】🌄新年のご挨拶🌄 メンバーシップも始まります！",
@@ -301,14 +303,6 @@
           "published_at": "2026-12-27T02:49:45+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/HZW5H7PTrY0/mqdefault.jpg"
-        },
-        {
-          "video_id": "aZS2r-Unpeg",
-          "title": "ゆらぎ、22分、彗星、ワープ…すべての手がかりを繋げるために新たな知識を探しに行く『Outer Wilds』を実況配信【積み良作インディー崩し部 020_#4】",
-          "url": "https://www.youtube.com/watch?v=aZS2r-Unpeg",
-          "published_at": "2026-12-26T03:52:38+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/aZS2r-Unpeg/mqdefault.jpg"
         }
       ]
     },
