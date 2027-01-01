@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:52:31+09:00",
+  "updated_at": "2027-01-01T18:50:12+09:00",
   "failed": [],
   "channels": [
     {
@@ -9,6 +9,14 @@
       "live": null,
       "upcoming": [],
       "videos": [
+        {
+          "video_id": "pw8uCNKFHB8",
+          "title": "ゴミを漁っただけなのに【Dumpster Gang】",
+          "url": "https://www.youtube.com/watch?v=pw8uCNKFHB8",
+          "published_at": "2027-01-01T18:00:12+09:00",
+          "kind": "video",
+          "thumbnail_url": "https://i.ytimg.com/vi/pw8uCNKFHB8/mqdefault.jpg"
+        },
         {
           "video_id": "ScV7RsiDNgg",
           "title": "SANNINSHOWのやらかし集【2026年まとめ】 #shorts",
@@ -48,14 +56,6 @@
           "published_at": "2026-12-31T19:56:05+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/HhOR7osj1Rg/mqdefault.jpg"
-        },
-        {
-          "video_id": "Fh7He7z7V1E",
-          "title": "SANNINSHOWの大笑い集【2026年まとめ】 #shorts",
-          "url": "https://www.youtube.com/watch?v=Fh7He7z7V1E",
-          "published_at": "2026-12-31T17:30:32+09:00",
-          "kind": "video",
-          "thumbnail_url": "https://i.ytimg.com/vi/Fh7He7z7V1E/mqdefault.jpg"
         }
       ]
     },
