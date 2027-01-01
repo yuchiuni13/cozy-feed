@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:44:05+09:00",
+  "updated_at": "2027-01-01T21:53:03+09:00",
   "failed": [],
   "channels": [
     {
@@ -120,13 +120,7 @@
       "channel_id": "UC2GuoutVyegg6PUK88lLpjw",
       "handle": "@norunine",
       "name": "兄者弟者",
-      "live": {
-        "status": "live",
-        "title": "#1【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
-        "url": "https://www.youtube.com/watch?v=UUCpku1EoO0",
-        "started_at": "2027-01-01T20:00:09+09:00",
-        "thumbnail_url": "https://i.ytimg.com/vi/UUCpku1EoO0/mqdefault.jpg"
-      },
+      "live": null,
       "upcoming": [
         {
           "title": "#6【Escape the Backrooms】バックルーム脱出ホラー【弟者,メロ,ちん】",
@@ -148,6 +142,14 @@
         }
       ],
       "videos": [
+        {
+          "video_id": "UUCpku1EoO0",
+          "title": "#1【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
+          "url": "https://www.youtube.com/watch?v=UUCpku1EoO0",
+          "published_at": "2027-01-01T20:00:09+09:00",
+          "kind": "archive",
+          "thumbnail_url": "https://i.ytimg.com/vi/UUCpku1EoO0/mqdefault.jpg"
+        },
         {
           "video_id": "xKyMFcKQ1WM",
           "title": "【大晦日】みんなでゲームしながら年越し配信！【2BRO.&3人称+1】",
@@ -187,14 +189,6 @@
           "published_at": "2026-12-30T18:30:56+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/PZDki5uXkNE/mqdefault.jpg"
-        },
-        {
-          "video_id": "ExWWXPkRePo",
-          "title": "【OUTLIER】年の瀬にみんなでかくれんぼ！！【2BRO.+1&三人称+1】",
-          "url": "https://www.youtube.com/watch?v=ExWWXPkRePo",
-          "published_at": "2026-12-29T23:18:37+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/ExWWXPkRePo/mqdefault.jpg"
         }
       ]
     },

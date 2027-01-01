@@ -1,8 +1,33 @@
 {
- "updated_at": "2027-01-01T20:44:05+09:00",
- "failed": [],
+ "updated_at": "2027-01-01T21:53:03+09:00",
+ "failed": [
+  "local"
+ ],
  "genres": {
   "game": [
+   {
+    "title": "Amazon“スマイルSale”の初売りが1月3日9時開始。セール対象商品の一部が先行公開",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzWXpUeEJvNGNEXzNWU0QzMVNFaTVTbENRdnBfTmszVUwybWVIcEFJc01xdVhvQmg5SC1xaVlTNzY2MXFWbEk2TDUxaFoydlFjSmlaZW1yb000QQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-01T21:10:00+09:00",
+    "tags": [
+     "sale"
+    ]
+   },
+   {
+    "title": "『超かぐや姫！』かぐや＆ヤチヨ《ハッピーシンセサイザ》MV公開",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ERm5OODNpQ3BRSDJobk9HeEZ4Q1Brakc4ek5JWFltR0NNVU1pbEc5eGJzT0JEbE83TVNEazVuNXBFZktveDVZOHBJQjRSUFRhZ1I1QlNPOGVOUQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-01T21:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "【超かぐや姫！】かぐや&ヤチヨが歌う『ハッピーシンセサイザ』デュエットバージョンのMVがフルサイズで解禁。オリジナル版を手掛けたキキによる描き下ろしイラストも公開",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mSzU2QXNYYTlzZFU0N3RpdHlqLVA1R09vNllNcGo5ZXpkaUdCajk5RlRFMjBOM3hsZjliYzhoTjZ0VUFSa3gteTJlTjdJcnRNam9MU2FQUQ?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T21:00:00+09:00",
+    "tags": []
+   },
    {
     "title": "アニメ『無職転生III』第2クールが2027年7月放送決定！",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeE1ScWtrVF84ZHAxczBfWEdhRUd1QmRNTHNqUFAxVXZYZVdwbHRlVE5LcThyajZrWkZmZ0xNY0RIM2NsSGVEZUNtVVM0NUEyeHF3RlJrX1lxZw?oc=5",
@@ -55,6 +80,13 @@
     "tags": [
      "sale"
     ]
+   },
+   {
+    "title": "記事一覧 - 電撃PlayStation",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ycFRNQjdqRFBRb1pvWFd5SGdZNVg5NHM4VlhnYk5USHBsTG40UGhqdmtUdC05NG5Mdlpad2lYeUkwbnQ2NVNzbDNYQ212a1l5b0U4WW5fRmk?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-01T17:27:59+09:00",
+    "tags": []
    },
    {
     "title": "Switch版『風来のシレン6』が最安の65％オフに。スマホ版『6 plus』も初セール",
@@ -167,6 +199,13 @@
     "tags": []
    },
    {
+    "title": "テイルズ オブ ジ アビス リプライズ (PS5)のレビュー・評価・感想",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zVFRyY3BNc0dMMW95QmI0djYxZTExOGJLT05JTllGZTVMdXg3QmZYVEF2R0tOUWRwMVk3U2Z3WUZLVC1Qc3FWUUEydzdtWEg1Y3JsUHRPTzBBNTlv?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T14:00:00+09:00",
+    "tags": []
+   },
+   {
     "title": "Steamではここ最近「1日平均160本」も新作ゲームが出ていた。過半数がAI使用を開示、激変の3か月",
     "url": "https://automaton-media.com/articles/newsjp/20270101-488077/",
     "source": "AUTOMATON",
@@ -271,6 +310,13 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0UUZXUTFkLVFmZWFPNVptT2dILXJyRnowRjRWeDRwRVJkNklYcjMxci1pQkhwQkRIbm53RnVuNWVLQUJGQlpOdFdCLTlGb25CeU1NeWJmcw?oc=5",
     "source": "ファミ通",
     "published_at": "2027-01-01T11:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "『ドラッグ オン ドラグーン3』13周年。『1』の約100年前を舞台に、長女ゼロが妹たちを皆殺しにするため戦う衝撃の物語とクセモノ揃いのキャラが唯一無二【今日は何の日？】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NcVM2ZmV1UEdXeURHY24xRWNXbXhQUnNVZVc1cHNVUW14bGpnRThxSVFsb2FQY3dGbGpSY0RVWDlTMS1ZRXNwbTFFb2VFR2pCWnRZUy1lWkRzOWhpY1ZMWUZEbHdqTXFQckE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T11:26:58+09:00",
     "tags": []
    },
    {
@@ -636,6 +682,13 @@
     "url": "https://automaton-media.com/articles/newsjp/20270101-488035/",
     "source": "AUTOMATON",
     "published_at": "2027-01-01T00:31:58+09:00",
+    "tags": []
+   },
+   {
+    "title": "2027年01月 - ニュース一覧",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Yb0VQR0NkcXNoOVRwYWNSNmI1Vng1VlZENjB0aFN5bHhpb19LOUJJbWtESVRrN2ZZVm1tT2pPSlVxOHluVnYxMW53Ymd2OXlHZFdz?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-01T00:17:47+09:00",
     "tags": []
    },
    {
@@ -1674,6 +1727,13 @@
     "tags": []
    },
    {
+    "title": "『ヴァルキリープロファイル』が発売された日。悲しくも美しい物語がいまも多くの人を魅了する名作。追加要素を加えた移植版『-レナス-』は発売20周年【今日は何の日？】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yVGpFcDJldURTYlJNai1YaFVfU0F6dXZTMzdFaVFVcTNka04yVGVUU2dYVnVuYjh4cHZWTU9kaUl3enh6OThabmMwUmdRR1p6ZGFfSHRPQ09ENHhNcGFKUnZmNEJ6Yl9BVmc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2026-12-31T09:51:20+09:00",
+    "tags": []
+   },
+   {
     "title": "PS5/PS4向け「PS Plusフリープレイ」1月はなんと協力マルチ『ゴースト・オブ・ヨウテイ Legends／冥人奇譚』など配布へ。豪華4本立て",
     "url": "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/",
     "source": "AUTOMATON",
@@ -1880,6 +1940,13 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVUJpbVRHVzl5VjlZRHlHVXkzOG5QWkl5eUFESHBNelF1UTBoUDZrZFdSYUVmUVlLSUZPY2hZUk45NVgyazJOZXNBZUhkTG9Cd0taQ2xLV1lLb09ySWFjcHpaTGE4ZlIwU3c?oc=5",
     "source": "ファミ通",
     "published_at": "2026-12-31T00:12:30+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (2/10) 【コミケ109】2日目コスプレ速報。『ゼルダの伝説』リンクの凛とした瞳に吸い込まれそう。『キングダム』楊端和の勇ましさも『チー付与』マーガレットのジト目もすばらしい",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTVppalNNenZteU9VOWtIRUt2cHUzRGVwOXlpV2RELWNaWl8tdlVTbTJ0aWNZZmlfcjhpZXNlaWlqUVhfcmNHY0N5eTJqTWp5Yjk5XzdvTGNtTUpQZkVfSFJ6Q0U4aWpGekE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2026-12-31T00:12:09+09:00",
     "tags": []
    },
    {
@@ -2522,6 +2589,13 @@
     ]
    },
    {
+    "title": "画像ページ (7/20) 【NIKKE】人気キャラランキング2026。第4回公式人気投票の結果まとめ。1位はシンデレラ【メガニケ】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85ZThmWjZTbUlfSEF0UUxZQ09vRF9BYS1OaXBQcHBQNGNFODludE5PTWF3ZnlmeHFwdUdKOTJQVWdEeW1KVFAydHZxMjZEYjlaaW5ZRHJjbmN5RTJSVGk5WWpQUXp5OXZrUWc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2026-12-28T23:30:18+09:00",
+    "tags": []
+   },
+   {
     "title": "画像ページ (8/20) 【NIKKE】人気キャラランキング2026。第4回公式人気投票の結果まとめ。1位はシンデレラ【メガニケ】",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0a0VRWU5uQk5OTHRvNjROWmpiam1yd09JTlQ3Z2J5MzlvRHNrUjd2SDExNER5Z0M0Z2otR25XX05TVTZ5allBQzNGLURyNDVRYjJFaFNVY2JHZWFlTkVGX1BxZlRGMl9XQlE?oc=5",
     "source": "ファミ通",
@@ -2820,6 +2894,12 @@
   ],
   "drama": [
    {
+    "title": "『スター・ウォーズ：アソーカ』S2本予告＆ポスター公開　アナキンが突きつける新たな試練",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmVHhKc0dpYXhlUzRMcWhreTAtVXRmeHZsWGxIS3J4THdkN1RHUTUxQ2hrVFRzUVZEM3g0NndOdjdWVFhfSGpBTU54a29jemc3OHZSenlMa1V5OHBTYmhHZjVn0gFnQVVfeXFMT1RneVNzT0swME52SDhxUGFfUTQ1NDdJZlhBTmV4bHd4N0ZQZ1Y3a2YzSTFWOEd3SDhFbjFFYVVSQjNMV080U25oSGNGOElpdjVhNjVsazV2bTZJMXZPOTJuRkpBWUZ0SQ?oc=5",
+    "source": "リアルサウンド",
+    "published_at": "2027-01-01T21:20:32+09:00"
+   },
+   {
     "title": "2027年の注目ドラマと配信日カレンダー",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV29OQ0o1T1lJSWxxTmw1akRSSHNrTVA5ZEk5dGl0Y09RYmliaFhZLThiRnN4S1lkNHJRNDFDMUhFcWVZanZLNXlmQTdWMF9ZZHBnaGo1YS10MzlZd0ZWMXVsa2tQMXBiamgyZk8xWEpYb19XNUxrVG5uVWlSM1ZRSVZIN3BXSGdQd2Jpbk9lbHNkMXpRSFE?oc=5",
     "source": "Pasquale Pillitteri",
@@ -2842,6 +2922,12 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnbTdBYjJQNERzdDB6bU1DSkFGMDJtUUtnMmg5dUYtck5zM19LYm9RR0hLcXh3M19fOGFTV0pWRlBOekxhc3BQbkpLQ1BJdw?oc=5",
     "source": "海外ドラマNAVI",
     "published_at": "2027-01-01T18:00:09+09:00"
+   },
+   {
+    "title": "「アベンジャーズ シークレット・ウォーズ」から「ゼルダの伝説」まで、2027年公開の期待作",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qb3B1SnRCdTBUb0EtamZJT1BBdG9sZVFUYlZ2Y01McTFOdUpEVm44Z0dNY0NHNGpOZGxEd0hwekRXb1BpQ0NjLQ?oc=5",
+    "source": "映画.com",
+    "published_at": "2027-01-01T18:00:00+09:00"
    },
    {
     "title": "「アオアシ Season2」第2クール、Eテレで27年4月放送開始 27年1月2、3日に第1クールを再放送",
@@ -3488,6 +3574,12 @@
     "published_at": "2027-01-01T20:08:30+09:00"
    },
    {
+    "title": "約500発の花火で2026年を締めくくり 大晦日恒例のイベント…地元保存会による「羽衣の舞」も=静岡市（静岡放送（SBS））",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41VVJ2MHU0N3piaWdkaVJHbzFBMmFpYlU1WlZPRnM1cmlWalVFS3lhUm5ib1NKc2NlZUQteFdldmRSQnBPU0d1UkpRTHlwYWhwdjEtY05TQ3pVcExST0IwaXNHWG5SU1EzS3JXVlF0d2hfTUdDNHRiQTl3R3dleVk?oc=5",
+    "source": "Yahoo!ニュース",
+    "published_at": "2027-01-01T19:49:13+09:00"
+   },
+   {
     "title": "約500発の花火で2026年を締めくくり 大晦日恒例のイベント…地元保存会による「羽衣の舞」も＝静岡市",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pYmRBZUg2VjFOZlpyY25IRVNRcHhnWXhFRDRQT3dEZXY2a1VQa3RvOHBFNzRoN0hSdk8xV3ZQSjAydjBhS0hiZ2lYUlhTOWtLNHBuc2RWSTVfZw?oc=5",
     "source": "TBS NEWS DIG",
@@ -3791,6 +3883,12 @@
     "title": "常葉大浜松キャンパス、松菱跡地の複合施設、スズキ駅南事務所…浜松市中心部がにぎわう未来、見えてきた",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tS1l2ZEtmd28tSXdEb0ZEOG5EbzV2TFlBVVNseWE4eFpEM2VrT3NGdzZrSjNZWS00aVlHaU84cUQxRkg1eGFLRzFaYk16YW9qaDF6blJ5MlVsQ3M3NTRxQnVrRy1SRTg?oc=5",
     "source": "中日新聞Web",
+    "published_at": "2027-01-01T05:10:00+09:00"
+   },
+   {
+    "title": "【群馬県】1/1の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OczhLbC13ZW9hdWZOOExwb2NlY0dvNmpUaTFBOEpES05HTlNvMko0blVOdjRYNVVpQ3J2d3FBSHpGT2hnR2xIZENpRXpDUQ?oc=5",
+    "source": "FNNプライムオンライン",
     "published_at": "2027-01-01T05:10:00+09:00"
    },
    {
