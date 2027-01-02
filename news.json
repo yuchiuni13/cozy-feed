@@ -1,15 +1,57 @@
 {
- "updated_at": "2027-01-02T20:38:11+09:00",
- "failed": [
-  "local"
- ],
+ "updated_at": "2027-01-02T21:47:21+09:00",
+ "failed": [],
  "genres": {
   "game": [
+   {
+    "title": "アニメ『猫と竜』第2期ノンクレジットOP＆ED映像公開。猫たちがいる温かい風景と主題歌が楽しめる",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlQWJWWktyUmJHaG1XdFFTMGVzNkY2YVlkTUgxX0NiWUhxR1NvRjNvcWQ2ejhnTXBhSXhGWU93TUVVRkZ2aWtuTExXMWJLLXZRcXpaZ09TdXh2QQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T21:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "『刀剣乱舞』刀剣男士ゆかりの地を巡るガイドブック改訂版が2月5日発売。2024年以降実装の刀剣男士スポットを追加！",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNmdHdTFidENCdjdCeEhPaGRZZGhVdlVmR3lrR3VGbko4d2gzLXNkVkUzSHBaREFQcTVXOUZEZzhtbE5oSkxOamtvRXNxeFRuY0d6UU14bHlEUQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T21:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "『ダンジョンアーティファクト』カードの種類は400以上、美少女キャラと「本格的カードゲーム×デッキ構築ローグライク」の奥深いゲーム性が融合【とっておきインディー】",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zcWtwckxmUFFMb28xRE1lUmJIMk16YXVtUjNzZmZleXl0MnRPSmg4Z2tKeEJzUncwV25ORDVsVktSSmVJS1J0a2xEdFVrbWZjRWlKM01nRQ?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-02T21:00:00+09:00",
+    "tags": [
+     "indie"
+    ]
+   },
+   {
+    "title": "『葬送のフリーレン 別譚』第1話から3話が公開中。幼きフェルンとハイターの本編前日譚",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82dENxbnhOanNGMW5LeW82U1hidWY5a1I2cXdneTA1MkJlNEd3akQ1d25nbEtEd2dXVjVtYmQydzY4VFh1blhkamJCbXRLcmRDMkswQkx2V25fQQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T20:44:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "ひたすら「石を蹴る」ゲーム『石を蹴れ』2月3日にリリース。磨いた石は売って、より良い靴と交換し、さらに硬い石を蹴って磨",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlQ0pjalZacEhaUU45S3ZscEpzRDhoRnNoVmg2M1NGdTk4VnNpSW5pTkpEX2xlV0I5TmkzU04yNHFlbVNWRHJyZGNsUFd2ZTZTR3hJVDI4NG14M0pqYlpacXlFMm9Ga0s2QkNscE9lUHJRM01JXzBHTVNNSQ?oc=5",
+    "source": "ニコニコニュース",
+    "published_at": "2027-01-02T20:33:39+09:00",
+    "tags": []
+   },
    {
     "title": "Prime Video（アマプラ）1月配信まとめ。映画マリオ最新作『ザ・スーパーマリオギャラクシー・ムービー』1/2より見放題最速配信",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FYy1lQmhSNldtbGF0WEVMVFhmOHg3MzhfMnVpLTFkQjU4U21CU2R6MnN6Ym1zN3JnVzJ1ZE12UVMyRUN0Z3k5OF81a2tfekRKeXB1UldZUHJEUQ?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-02T20:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "Goose Byte、未知の惑星を舞台にしたナラティブ・サバイバルクラフトゲーム『The Signal: Stranded on Sirenis』早期アクセス版を27年2月4日にリリース",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wR3VhTGw4WFlUZS1xN19PbHBiRUdEZW5HRVhxV2lKX1M2SzVjcU5iSkktU1NKdmJsaHZFMmdmLW5vSUp0?oc=5",
+    "source": "gamebiz【ゲームビズ】",
+    "published_at": "2027-01-02T20:21:00+09:00",
     "tags": []
    },
    {
@@ -2916,48 +2958,6 @@
     "tags": [
      "sale"
     ]
-   },
-   {
-    "title": "『鳴潮』ほとんどのキャラクターをふたりのアクターが演じていた。待機モーションの8～9割はモーションキャプチャーで制作。本社スタジオ潜入＆独占インタビュー",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zUGNtU3dOUzJiV1RZYU5JNXVQU3h4WmhJcTFZQkRFZFk4NlhLNjViVzVEd1VqMmZQcUd5WUdMeWNfeVBkVmNQSWJXTzgtX0pMU0V0Uldndw?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T11:55:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "【PS Plus】1月のフリープレイに『Ghost of Yōtei Legends／冥人奇譚』『Kena: Bridge of Spirits』など4タイトルが登場！",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUno2Vk1FRWVjdnZuSTlBbHcxeDUtQTYtREFXNFhFejRVRWYtVGN3OUNzWXd1d3hhazNJb01RY2Q3cHdvZUI3UWlEV3dWOVZVeVljMFJHU21odw?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T11:46:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "12AM BLACKOUT、新作一人称視点サイコロジカルホラーゲーム『JIAOHUN』体験版をリリース",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0xZjdZNG9acFYxVWpYQXdnMy1ZZXlxVW5RRDA4Qm9WTEdIc3gyOHF1NkYwWjFVLXFGU2ZRRzVYdWNpR1JW?oc=5",
-    "source": "gamebiz【ゲームビズ】",
-    "published_at": "2026-12-31T11:41:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "『メダロット』が発売された日。トレカやアニメなど多方面に展開したメディアミックス作品。独自のシステムが支持され現在も根強い人気【今日は何の日？】",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DZHJGUW8zX2ZZUzd6Z2lKT0FqRjY0OHA0TXk2U0VwRTc0LTVnZlBJMmYwU09sZ2dHTFFkeVg0eTNXdTVlQ1A4V2FDTzFBSkNneE5vZTM0TDJqTnVWdnBMalhNdzYzZmYzQ3c?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T11:40:35+09:00",
-    "tags": []
-   },
-   {
-    "title": "Switch2やPS5を初売り！ ヨドバシカメラ、初売り情報を公開 1月1日8時より販売スタート",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BRm44anl3a3JqX19pTHpDRFdYTnprTnRqWEVDOWg1WTNDTkZ3a3AxTHdyQzVuVzJnLXNkNFhqVGNKX2pyMHo3ODZnTFhoS3lnZFNpcjNFVlJlZElhM1FMQUtLRHZtQQ?oc=5",
-    "source": "GAME Watch",
-    "published_at": "2026-12-31T11:38:06+09:00",
-    "tags": []
-   },
-   {
-    "title": "Switch2やPS5を初売り！ ヨドバシカメラ、初売り情報を公開（GAME Watch）",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTlQxaDFLUkxrbUZXdHRmYm1jRHBvbE5BWF9sd3N0VThXOU81aGIxNXp1RWFXTDl2X0cxczV2Z1FJRThoaEZfMmtwNmhjQnMyMUpSdG1fa01vXzNyb2o4ck1wMGhSN05lZ3hJaU9xV2ZKeWlHdE96Z25xMWhIY1U?oc=5",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-31T11:38:00+09:00",
-    "tags": []
    }
   ],
   "drama": [
@@ -2972,6 +2972,12 @@
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RS1hlZkVMRkIyYVFkbWEwcnFtT0xWcE9WZ0RuRzlYcWRiRDFGNFVzYjhtb2xsR09qMXZUcUNLUzk0Nk4ySzF1N1dSTE5TdnRK?oc=5",
     "source": "ハリウッド・リポーター・ジャパン",
     "published_at": "2027-01-02T18:40:16+09:00"
+   },
+   {
+    "title": "キム・ジフン×パク・ジュヒョンW主演韓国ドラマ『シゴル アモール』作品情報｜配信情報・キャスト・あらすじ",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1eTJQZVlCQmVGajJxWTRvc0kzMFhQX1M1VV9RV2JrZVI3Z19RSWdJLVFwTWN4U0lqUXpsbXZvelhkNWUwcDhiY2s5djQ?oc=5",
+    "source": "オリコンニュース",
+    "published_at": "2027-01-02T18:00:00+09:00"
    },
    {
     "title": "『プロジェクト・ヘイル・メアリー』のTシャツ人気が爆発！「マンダロリアン＆グローグー」「スターフォックス」も好評！電ホビ的2026年ベストセラー！【⑧アパレル編】",
@@ -3020,6 +3026,12 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jWWg0WHNZMHJCVmQ4cmVQMFhBN1ZBOEU4SUJjMU9wVHU4eGpmUEk0MXlOTi1USjd6VjZ5b0JnRTMyV3RxTlgzaFpmcGlURG5vblhXNlZ4WkplWmxnX3ltNXBhT0l2Z1F2TWJtS29MSThNWGdBZUZqUQ?oc=5",
     "source": "ニコニコニュース",
     "published_at": "2027-01-02T10:45:20+09:00"
+   },
+   {
+    "title": "『Mr.都市伝説 関暁夫の裏都市伝説』、新作「呪い地」全17話を1月1日(金・祝)より「タテドラ」で配信開始",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhZ0c1WDE0ejFDelR3X1gweU1JSm02WHg0WXRzQ1IwMk0walJSTE5ZY0xRMjFpN3BHS0xRSTZJdE9kVHdrX3lhTS1ybWhqOVl0Z2p0ZHpLUzZrVGVFT2FVTzBMUF9YdURWY01CaU9GSXdIbVlqcjlyTA?oc=5",
+    "source": "ニコニコニュース",
+    "published_at": "2027-01-02T10:45:19+09:00"
    },
    {
     "title": "映画「オリエント急行殺人事件」",
@@ -3208,6 +3220,12 @@
     "published_at": "2027-01-01T18:00:00+09:00"
    },
    {
+    "title": "チャ・スンウォン×キム・ドフンW主演韓国ドラマ『引退要員＋管理チーム』作品情報｜配信情報・キャスト・あらすじ",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zTmNBUzJORHJEaVc2YlRJcFVyNmVuWW5maERlNjhnSHUxN2g4ODEzX05WVlpfM2pzY2xJWmt2eVdwZW9qTDBkSFg2bkI?oc=5",
+    "source": "オリコンニュース",
+    "published_at": "2027-01-01T18:00:00+09:00"
+   },
+   {
     "title": "中国SFドラマ「We Live in Nanjing」Netflixで配信開始―21年を隔てた通信を支える科学",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkbmlhcWFyQzVlX25DWDFVTnBxdEVGMHJ0NktVS2FmLTd5QUtDd3JLS1VjUUo5LUN3OHp4Y3BaMjBLLTA0UTZUUUlaMW0tek45OUVsMlVLZ3dyT1ZvQW5zT1J2Y9IBaEFVX3lxTE5fckY3eDkwU3AzM0FYLWhnLUk0eVZQTTBMMmFDVGNRTVFwNHFITGpuaTFDeHN2dFg2UTdRY0lpWk95WGt6eHItZzlFMjlVY21hTFhXampkelVsOVc1R0NWNGhkZkw4SkVR?oc=5",
     "source": "財経新聞",
@@ -3286,6 +3304,12 @@
     "published_at": "2027-01-01T13:46:00+09:00"
    },
    {
+    "title": "テレビドラマにおける官民連携タイアップをコーディネート 政府機関（日本・タイ）・自治体・民間企業との協賛体制構築を支援",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aQThURkxnLWx2dlBtbmw4SktRT2JLSEFISWhQaW83bjNnc3djbjdsTW9VNGkwdVFRcEp2d0U0elgteVBKUlZRRzV2QnNaUldXWXJ4ZU53R1Q4MkYtWG1PaENUTGFRdHh5TFJrSnJSOE1oZmtkMHc?oc=5",
+    "source": "ニコニコニュース",
+    "published_at": "2027-01-01T13:45:14+09:00"
+   },
+   {
     "title": "『スター・ウォーズ：アソーカ』シーズン2、アナキンとの師弟共闘シーンも 本予告＆ポスター解禁",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PV3RfVkptWjNseUpFU3RGcVNyR1BlWkRwNVVvNm45Z2dyUmJDdUltY2xUVVF6NVd5cTBHc3FSYlZXVmZXTkplS1FaVWNTWHM?oc=5",
     "source": "オリコンニュース",
@@ -3344,6 +3368,12 @@
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdWVkbEg1c1ViNjBtMmJEWjBhT0V5UHFEMnppbWlicTdQVEpiZjZIYk8xNHNNX2lDc3BUWEhEeUxTWmEzZ3hndlZxYko5OHQ1SE1N?oc=5",
     "source": "ファッションプレス",
     "published_at": "2027-01-01T11:19:47+09:00"
+   },
+   {
+    "title": "映画『CLUB KID(原題)』音楽がつなぐ自由奔放な男と突然現れた息子の絆、A24注目作",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xbXlGS0p0cl9BZmViQU8xSjVBSUJ4Nm1vVlZNRXREalpWdm1nUXAtU2tILUZDRy1KeDdmZTQ5YmFndTdzdjgzb3pPOU5JMmVzbmo4?oc=5",
+    "source": "ファッションプレス",
+    "published_at": "2027-01-01T11:19:46+09:00"
    },
    {
     "title": "映画『クリスマス・キャロル／3人のゴーストたち』ジョニー・デップ主演、聖夜の旅を描くゴシックファンタジー",
@@ -3406,6 +3436,12 @@
     "published_at": "2027-01-01T08:45:23+09:00"
    },
    {
+    "title": "第7話 仕事か恋か・・・究極の選択！修羅場の宴！",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVM0l5anMzaUR6Y2EtdEdFc1JPZ1BNcmtQamhlYlczemZndDc0OTA5UG5UcVJMZW9QMjhDSVRyOEJQNnZEVjZ6b1A1dw?oc=5",
+    "source": "TVer",
+    "published_at": "2027-01-01T08:44:36+09:00"
+   },
+   {
     "title": "2027年公開・配信予定の海外映画＆ドラマ18選──『ゼルダの伝説』や『ナルニア』などの注目作を月別に紹介",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2SGZDRGYtSE9lbHJjQmVubXZtUTVjZy1fMEE1SzU5VXprS1JDQnNqeTMxRUxrOWs3ZWVhcVFkMXNyUEczV1Vj?oc=5",
     "source": "フロントロウ",
@@ -3440,6 +3476,12 @@
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Nbk93UmtMX1BwVmpSb1I1My1oeG9jTW5lTjVaUzc1dHRjNGJwY3pkMkt5enAzRF94dG1IanhsSHhoMUZVUkQ0?oc=5",
     "source": "Dellows News",
     "published_at": "2027-01-01T03:31:19+09:00"
+   },
+   {
+    "title": "画像・写真 | ちゃんぴおんず・大ちゃん、真冬の神宮外苑で半袖短パンのまま「さくら」熱唱 19枚目",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbGYyRGlkZW5JaDVybGdaMjQ0ODRTRFp1UW1DUkY3YXNTYkRnSVpZa0xKV0xuZW5md1kwZmtuYnBsZVVpTWJnUTRKTERhczh5eDJJOEVUM2hDS2s?oc=5",
+    "source": "オリコンニュース",
+    "published_at": "2027-01-01T03:18:34+09:00"
    },
    {
     "title": "U-NEXT、2026年人気作品ランキング発表　『VIVANT』が史上最多の視聴者数を記録　映画・海外ドラマ・韓国ドラマ・アニメなど",
@@ -3942,10 +3984,40 @@
   ],
   "local": [
    {
+    "title": "アシカやアザラシが正月風にお出迎え 伊豆・三津シーパラダイスで正月イベント 静岡・沼津市（静岡朝日テレビ）",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aVTN1TWJUQ1hOaXJQVnRvZEJFNVVGWGNkYm5UX2k1MUt2c2lwUFZGNEg3Y1gxeFhoUW1UZ09pLUhJRG9ySnVxVy01U2tIcDJVdEhrS3lTTmRpc0FLT3hORF9jQXl6NXQ0b3M2SHRHTGp3YjF3dGNxS2hfdFZjQnc?oc=5",
+    "source": "Yahoo!ニュース",
+    "published_at": "2027-01-02T21:26:54+09:00"
+   },
+   {
+    "title": "新婚さんに海水掛けて家庭の繁栄を祈る 江戸時代から続く伝統行事「水浴びせ式」 静岡・熱海市",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQ2lJWW1CdlhfZ2ZqcjVsdE4zcms1M2xLcGUzemkydm1yUGljYnptRHpPTVRVclFoMFZRM1ZaWllwNFNrNG5QbW4zczl5SEVUNVNHdkQydllmRVZWZkE?oc=5",
+    "source": "LOOK 静岡朝日テレビ",
+    "published_at": "2027-01-02T21:23:39+09:00"
+   },
+   {
+    "title": "【衆院選】静岡7区 今回も圧勝に向け自民党・城内実 候補が独走 国民民主党・北野谷富子 候補は低迷 参政党・袴田サヤカ候補も支持を欠く 中盤情勢",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04OGJwZWJfak5BWXVVTDFIMEt2MDhuZXg4eVVuZ3pQdG5ub1lodFk1eXJmT2d2TVBmZy1BSGZNSGNQdGdydFkxQ0t4WXdOZk9GTnByYXNjUUpQWm51RmVN?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-02T20:50:45+09:00"
+   },
+   {
+    "title": "静岡学園が4ゴールで青森山田に快勝 全国高校サッカー、沢井2発「得点王に」",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tZllseUhONW5XNFdMbnJYYmgwMllxRzloVWN4YnVWTlp3Wmx0bGh0YzA3YTNIOGtab3JyOTNYM2ZON29HS09EeE9WOUdiQXJGR3NySlFNMU1QUWNYU1VWT1J6eXV1M2hjU2pZ?oc=5",
+    "source": "中日新聞Web",
+    "published_at": "2027-01-02T19:50:19+09:00"
+   },
+   {
     "title": "​【第176回直木賞候補から（2） 伏尾美紀さん作『誰何』】コンパクトな入り口だが物語がどんどん枝分かれし、被害者と加害者の境目が曖昧になる",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzUG5RRldSYllGbl9LM3Zja2hPMHc0bkotNGt5Nkg4amN2dzFfd2wzMzE1b2FQam13SVZLV2hINzFmYW03MlAyRGtmRTlJbHZsTGZnZ0hZREtkMmQ5ZWkw?oc=5",
     "source": "アットエス",
     "published_at": "2027-01-02T19:20:00+09:00"
+   },
+   {
+    "title": "【静岡市ランチ】独断と偏見で選ぶ最強ランチ2027年版【10選】",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BblMzRGVXWFl2QmIxVWczdHR2RDNhb1F5bnYxTG1jMjRyUGFiTV8zSTVyaFp2d3Z1Qms0TkFNRU5Sc3FfUWFTdVpGbnQ4QXNjZXFvTTF6VQ?oc=5",
+    "source": "静岡市観光＆グルメブログ『みなと町でも桜は咲くら』",
+    "published_at": "2027-01-02T19:19:53+09:00"
    },
    {
     "title": "静岡県の今日のアメダスの記録(01月02日)",
@@ -3958,6 +4030,12 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45WGdoUnl5QlptTUhMNy1zNTRiaWJJVndjZWs0eVhpbGpqNm1EUjdTY2h2dTdvV2NHb3BrQWQ1alN1VGpOYWx0YS1qb3VmRW5Ja21mVW1taUloZw?oc=5",
     "source": "近江八幡経済新聞",
     "published_at": "2027-01-02T18:08:19+09:00"
+   },
+   {
+    "title": "東名高速 道路の気象影響リスク予測・天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBGaTJ6VllPMkxLcjVFbDdyUWliM0VqY2NyejNmLWxuVVVpdElLM0JzUHlTa2ZVcGVDSTdHejhrMWc0a05QMkE?oc=5",
+    "source": "tenki.jp",
+    "published_at": "2027-01-02T18:04:47+09:00"
    },
    {
     "title": "中国便ゼロでも国際線の搭乗者数19％増 静岡空港で韓国線が好調 1月3日からさらに増便",
@@ -4230,6 +4308,12 @@
     "published_at": "2027-01-01T22:55:00+09:00"
    },
    {
+    "title": "【JR東海】東海道新幹線の「計画運休や運転見合わせ」いつ頃、何を指標に決めるのか…担当者に聞いてみた【台風】",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oVGxKdEdIck1ENHBhcVJQclNUYlZLRXJUc1djamhjM19sNVhjSmZtZ2liWG5vUWZ6UVpucDZmVjFyWE9Kb1hSODhfZG10cE5sMjROdUxNaGVFMXVWUkVHN1kwRDBqZw?oc=5",
+    "source": "TBS NEWS DIG",
+    "published_at": "2027-01-01T20:59:16+09:00"
+   },
+   {
     "title": "元TOKIO山口達也さん「この先、お酒を飲んだら死にます。誰かの命を奪うかもしれません」 講演「アルコール依存症と共に生きる」参加者に伝えたこと【第1回／全5回】",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92QTZmLXhNUUltQlhQZktsR1VXdm16QXdtZm1yS1lXaklmVmFLYXdBc1lHZk50YUtKU1p0Mi1GSGhTWDdrZGk1TnFWRk9JblFyM1lyQ1IwNm5sclJ6d3paTzU0Q3V5OENkNXJ1MG1n?oc=5",
     "source": "au Webポータル",
@@ -4310,6 +4394,18 @@
    {
     "title": "【山梨県】1/2の天気予報",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pOFphc1Q1czBFdGZ2S0duelViU0pkY1RRaTBoSDVXdmhWTF9DUzlyZ1VnRVh5RWZIQjZnYkFNaUN5ZHlzTkZJeUpRVG8tQQ?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-01T19:30:00+09:00"
+   },
+   {
+    "title": "【栃木県】1/2の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pTzBmaWxFdm84RS1rdEpSUm9sRElfdHJleGpQZ0I2M2xBcVp1MUJQV1Q2Mm9DeWoyOUx4NmZFZVM0NEdrWWREQmNfa0VHZw?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-01T19:30:00+09:00"
+   },
+   {
+    "title": "【岐阜県】1/2の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45VlNoQW5iMkpuSkk3Wno2aHFmTzUyOFplclVUckg3UjREdGp5blBMWHh6Z1pES3BicXZmOVVmOXFXcTctdHdKa1ROc2t2QQ?oc=5",
     "source": "FNNプライムオンライン",
     "published_at": "2027-01-01T19:30:00+09:00"
    },
@@ -5731,6 +5827,12 @@
    }
   ],
   "stationery": [
+   {
+    "title": "1月1日からはじめなくても大丈夫！ロルバーンの新作「日付のないダイアリー」で無理しない日記が実現するよ",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaV2JDT1laNVRwRWdjclYxUFptMmpuRDBGQmV1STA1WjFQOUl5NGxFQkRvUmVQNTJRekllTk9taGNNQlkwckotckZ4cmRHeXBwNXc?oc=5",
+    "source": "ウレぴあ総研",
+    "published_at": "2027-01-02T21:00:09+09:00"
+   },
    {
     "title": "ムーミンのステッカーが930枚も入った本が2,420円、手帳デコに使える『ムーミン デコれる ステッカーブック』",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwTEZoZXNYTGJmU3p1QVo1b3hhdFFpWWltQnNuSEhpUlBISllCaFA3QzlyeGZVQTNzcjJRcC1WU0tUQmVzSE5QSF9jV3BIRThKeVFLVFVyYm0yZ2RjTWNN0gFkQVVfeXFMT0Vybnl0em0yU1k3dXI3eDV5cHZ3Z1Z0OEZtNm80TndUU3lmSXItOEpPMkN3TjRiaTJQU2NYM0Q4RG1jRHRJem9FVHFnLS1tckpJZmRCTXBwUkJlcWVqeDJuY1R3Ug?oc=5",

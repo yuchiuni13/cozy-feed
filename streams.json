@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T20:38:11+09:00",
+  "updated_at": "2027-01-02T21:47:21+09:00",
   "failed": [],
   "channels": [
     {
@@ -120,13 +120,7 @@
       "channel_id": "UC2GuoutVyegg6PUK88lLpjw",
       "handle": "@norunine",
       "name": "兄者弟者",
-      "live": {
-        "status": "live",
-        "title": "#6【Escape the Backrooms】バックルーム脱出ホラー【弟者,メロ,ちん】",
-        "url": "https://www.youtube.com/watch?v=TC_bzgVU5ls",
-        "started_at": "2027-01-02T20:00:10+09:00",
-        "thumbnail_url": "https://i.ytimg.com/vi/TC_bzgVU5ls/mqdefault.jpg"
-      },
+      "live": null,
       "upcoming": [
         {
           "title": "#2【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
@@ -142,6 +136,14 @@
         }
       ],
       "videos": [
+        {
+          "video_id": "TC_bzgVU5ls",
+          "title": "#6【Escape the Backrooms】バックルーム脱出ホラー【弟者,メロ,ちん】",
+          "url": "https://www.youtube.com/watch?v=TC_bzgVU5ls",
+          "published_at": "2027-01-02T20:00:10+09:00",
+          "kind": "archive",
+          "thumbnail_url": "https://i.ytimg.com/vi/TC_bzgVU5ls/mqdefault.jpg"
+        },
         {
           "video_id": "UUCpku1EoO0",
           "title": "#1【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
@@ -181,14 +183,6 @@
           "published_at": "2026-12-30T23:15:36+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/zVySOIllg3g/mqdefault.jpg"
-        },
-        {
-          "video_id": "PZDki5uXkNE",
-          "title": "【デス内見】この物件、何かがおかしい…【弟者】",
-          "url": "https://www.youtube.com/watch?v=PZDki5uXkNE",
-          "published_at": "2026-12-30T18:30:56+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/PZDki5uXkNE/mqdefault.jpg"
         }
       ]
     },
