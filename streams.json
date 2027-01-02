@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T22:46:56+09:00",
+  "updated_at": "2027-01-02T23:37:03+09:00",
   "failed": [],
   "channels": [
     {
@@ -247,7 +247,13 @@
       "channel_id": "UCBe8b4GRwN-rirmuqtRz7Vw",
       "handle": "@LayerQ",
       "name": "LayerQ - Indie Channel -",
-      "live": null,
+      "live": {
+        "status": "live",
+        "title": "シーズンイベントを吸う。多国籍な協力プレイで狂気のピエロを倒そう【Dota 2 実況配信】",
+        "url": "https://www.youtube.com/watch?v=MI1gXBKO1Og",
+        "started_at": "2027-01-02T23:31:14+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/MI1gXBKO1Og/mqdefault.jpg"
+      },
       "upcoming": [],
       "videos": [
         {
