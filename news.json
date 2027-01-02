@@ -1,13 +1,38 @@
 {
- "updated_at": "2027-01-02T21:47:21+09:00",
- "failed": [],
+ "updated_at": "2027-01-02T22:46:56+09:00",
+ "failed": [
+  "local"
+ ],
  "genres": {
   "game": [
+   {
+    "title": "個人開発者のハリー氏、新作ハイウェイレースゲーム『BAYLINE(ベイライン)』のiPhone版をリリース",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LSXBGWlI2cjhGVHBWaHdtbWRVc3dlbU1WekkyRnUxQ1RLRzlITXJ1ZjFTcnF4WU9BUEhoM0Y3VHBfU3lm?oc=5",
+    "source": "gamebiz【ゲームビズ】",
+    "published_at": "2027-01-02T21:31:00+09:00",
+    "tags": [
+     "indie"
+    ]
+   },
    {
     "title": "アニメ『猫と竜』第2期ノンクレジットOP＆ED映像公開。猫たちがいる温かい風景と主題歌が楽しめる",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlQWJWWktyUmJHaG1XdFFTMGVzNkY2YVlkTUgxX0NiWUhxR1NvRjNvcWQ2ejhnTXBhSXhGWU93TUVVRkZ2aWtuTExXMWJLLXZRcXpaZ09TdXh2QQ?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-02T21:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "BAMI Games、2Dアニメ調キャラが登場する一人称視点のタクティカルシューター『ヘルキャット・クライシス』を発表",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52N2J0OUJKeXpybkY3eFpibXVwazRVVWJCbjczU0EtQld4Ylp2U1dJVWloc3lBR1J5QUhLNktlTWk3ZjZp?oc=5",
+    "source": "gamebiz【ゲームビズ】",
+    "published_at": "2027-01-02T21:25:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "個人ゲーム開発者のOG氏、ジャンプアクション『Meco(メコ)』をApp Storeでリリース",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OOWtyX295RWV6QlQ4R1lCTnRIUTMybGdaZUVubnMwczV6R3l3WjFkTWIwdmRnNUI3ZWdZOEdDamJublFN?oc=5",
+    "source": "gamebiz【ゲームビズ】",
+    "published_at": "2027-01-02T21:19:00+09:00",
     "tags": []
    },
    {
@@ -169,6 +194,13 @@
    },
    {
     "title": "Mythwright日、Steam向け工場建設パズルゲーム『Fakutori』を配信開始",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAyNXQyWUdfQ0tHajF2OHBvUHRSS0k4VkxpWEpRNkhVb1VRbjRDWlhUelVrQ3Z5NmtoWEh4Wmdia1NZUEJn?oc=5",
+    "source": "gamebiz【ゲームビズ】",
+    "published_at": "2027-01-02T17:55:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "Mythwright、Steam向け工場建設パズルゲーム『Fakutori』を配信開始",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAyNXQyWUdfQ0tHajF2OHBvUHRSS0k4VkxpWEpRNkhVb1VRbjRDWlhUelVrQ3Z5NmtoWEh4Wmdia1NZUEJn?oc=5",
     "source": "gamebiz【ゲームビズ】",
     "published_at": "2027-01-02T17:55:00+09:00",
@@ -630,6 +662,13 @@
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTmROS21BcmxyS1ZFZDVvdDBUdDhEUW1fQjVCN0l5RHhmY2Q5SXlFS01XSmZCNWcxOW5qRlkzMkdvY0ctR0wwX0FuSjhDSnpBX1J2Rkk4M3RRaUZ1d0pCTGpxRkdsZw?oc=5",
     "source": "GAME Watch",
     "published_at": "2027-01-02T00:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "パーソナルデベロップメント・成長への旅 (Switch)の関連情報",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3bXRGbWpwTHNpNF9ISDVqVExQN0NiaXBnTmNOYzRkenNmTFA2VFhjWFlZZEo3aU9yYmxncFZ3eUVLWVA3eHlLamgwdzdZRHBDWTg0M1VTeWpRLVk?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T23:00:00+09:00",
     "tags": []
    },
    {
@@ -2919,53 +2958,32 @@
     "source": "ファミ通",
     "published_at": "2026-12-31T12:00:00+09:00",
     "tags": []
-   },
-   {
-    "title": "大人気女性向けノベルゲーム『古書店街の橋姫』と『大穢』の舞台化が決定！『古書店街の橋姫』は2028年1月に上演予定",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lTWxNRG8zTUhkVU9UaHl2aDdVOWhJaWFHUEx6RzJtVnQ1RFZBMUlPRDRHTVhLY2tSOW9Vb3ozYUdNV0l0MHRERlNzRXNHb0RpMmZiWUs4V28?oc=5",
-    "source": "電ファミニコゲーマー",
-    "published_at": "2026-12-31T12:00:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "ガールズ＆パンツァー 白熱！ 麻雀タッグバトルです！ (Switch2)の動画",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LRHdKOGJEX3dMRlBERHpHUkRhUDRaZjY4WXp4YS1BVFFpUzhJY2EzRElFX2NFVHZXUktzMVVVR2pPSllpXzdicGpfWlVBWE1lTW9oSlhhREgxY016TWU2OVdmbHY?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T12:00:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "『NIKKE』新ニケ発表。ドロシー：ゴッデスが実装。新コスチューム“ドロシー：ゴッデス - 勝利の女神”もまもなく登場",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TS2lTeDd5ckt0WndaN2MweUZWWkpyTmQyclJlai1xMFVUMWZZa21XSFk1b2o0aHc1U2o2RmQ4N2ZOOTBLdWxMNUdIdFBaWXlvbHo4Y2ZaZ0xZb0NaME84by1QYmFiZ294enc?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T12:00:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "画像2/10＞kindleで『ハンター×ハンター』38巻分が35％オフセール。『ワンピース』『スパイファミリー』も安い！",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42UkJzMzhOTmdqM2J3dHd4OFJWNWlBc0l1Si0yR2RsU1YzUjI2ZHRSOU9sdmpOSUwxbG1OME5sZ3ZYelJFVWZMY0JXUHJEYlZ5d18xMlA4R2lpVkwyLVRHYk9LYUhkWGN5b0x3MA?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T11:59:00+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "画像9/10＞kindleで『ハンター×ハンター』38巻分が35％オフセール。『ワンピース』『スパイファミリー』も安い！",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEeXlOSmFJQ3lYTFpybS1MM2gxaGJLOFNGS2pjY3ZqLXlxbHFSZXZXRG0yQkFqdkg0V2tlMC1YYlZQNm41NEUyVGhkZUIwZUFRd0Vtc1BTNzhBU0RwaFc5MldESmQ2U2htYTFjSg?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T11:59:00+09:00",
-    "tags": [
-     "sale"
-    ]
    }
   ],
   "drama": [
+   {
+    "title": "（字幕版）第6話｜フジテレビの人気ドラマ・アニメ・TV番組の動画が見放題＜FOD＞",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EblNrZkZSOE5SVlBsc1dQMjRwLW9oV0FaUWczeEZvLUQtd19HMFV6bG80N25wbTJ5Z2xz?oc=5",
+    "source": "Howl.link",
+    "published_at": "2027-01-02T22:43:52+09:00"
+   },
+   {
+    "title": "ペドロ・アルモドバル最新作、ふたりの映画監督の物語「自己流フィクション」4月9日公開 : 映画ニュース",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XS01BdVYwQVZnWURqeHJVZzVzM1JId3h4bXk4akxDYTJXbEFlWk1XaUIyMXVINEFZbjFOaldlenpldEtoMkd6S1p3?oc=5",
+    "source": "映画.com",
+    "published_at": "2027-01-02T22:00:00+09:00"
+   },
    {
     "title": "Prime Video（アマプラ）1月配信まとめ。映画マリオ最新作『ザ・スーパーマリオギャラクシー・ムービー』1/2より見放題最速配信",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FYy1lQmhSNldtbGF0WEVMVFhmOHg3MzhfMnVpLTFkQjU4U21CU2R6MnN6Ym1zN3JnVzJ1ZE12UVMyRUN0Z3k5OF81a2tfekRKeXB1UldZUHJEUQ?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-02T20:30:00+09:00"
+   },
+   {
+    "title": "韓国ドラマの新戦略 苦難の歴史をIP化、映画クオリティーで描く",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqZUJMak5wVlVGSGxWNE9jWHc1QzZIR0xZLTdoMkVyY1d2c0ltMUs1SzFBcFVkSjBXZDBLZnduUWJRRHBrTHZKLTVnRDl4eWp0TDdIRTZuc1hKNzJLaVZBTnplWDc1NFNjdVlZ?oc=5",
+    "source": "日経クロストレンド",
+    "published_at": "2027-01-02T18:50:13+09:00"
    },
    {
     "title": "『スター・ウォーズ：アソーカ』シーズン2、ヘラとエズラの関係に変化？『反乱者たち』の“不完全燃焼”が解決か",
@@ -3996,6 +4014,12 @@
     "published_at": "2027-01-02T21:23:39+09:00"
    },
    {
+    "title": "新東名高速 道路の気象影響リスク予測・天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBfTnVsOVlyQl9iUlQtMTE3SHlabzlaSVhvWkJVM2VHM2FoY3FJUHY2N3BlOE92ZFhNeEJ0WUQzZG5wYlNXTlE?oc=5",
+    "source": "tenki.jp",
+    "published_at": "2027-01-02T21:09:32+09:00"
+   },
+   {
     "title": "【衆院選】静岡7区 今回も圧勝に向け自民党・城内実 候補が独走 国民民主党・北野谷富子 候補は低迷 参政党・袴田サヤカ候補も支持を欠く 中盤情勢",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04OGJwZWJfak5BWXVVTDFIMEt2MDhuZXg4eVVuZ3pQdG5ub1lodFk1eXJmT2d2TVBmZy1BSGZNSGNQdGdydFkxQ0t4WXdOZk9GTnByYXNjUUpQWm51RmVN?oc=5",
     "source": "FNNプライムオンライン",
@@ -4410,6 +4434,18 @@
     "published_at": "2027-01-01T19:30:00+09:00"
    },
    {
+    "title": "【和歌山県】1/2の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GdHpacm5IVWdyTEhfMGZhMjRyWmNQaE1CUzFETnRGVk1jamdQMEg0X1N5RFBpRFh2ellvOHFKMDkxTzlNMVE2Rzh3dElIUQ?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-01T19:30:00+09:00"
+   },
+   {
+    "title": "【秋田県】1/2の天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xYVhiNW9jbDJ6V3Q4VE5PRWU1aWk0TkZJTGdhQlJtZjIxVW1QVlVWbGFCTmt6NHFEcG9LZThMclRvTzRTVGlkT25XZXZXdw?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-01T19:30:00+09:00"
+   },
+   {
     "title": "静岡県の今日のアメダスの記録(01月01日)",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fZy1LTFBFTVlFcHN5TjVySFdlcGxsZE5IVEZEaHhXdmlicnFkZ2loMFg5WTM5d0hSekFpX2Y0NHFLQ2FiMmJ1dVNoVFpidw?oc=5",
     "source": "tenki.jp",
@@ -4426,6 +4462,12 @@
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zX1pGdG52NTRhRkc1RnFtQXJVWVhtZXV3VnFIUHVSQ0dRNFJJWjkyREpDbVZvUW9RRXJ3TVNTaUhDcXRoZEc3Z1BBOHZLZzY1Q3c?oc=5",
     "source": "静岡ライフ",
     "published_at": "2027-01-01T18:04:30+09:00"
+   },
+   {
+    "title": "【元日】静岡県各地 初日の出・初詣 ”新年の願いを込めて”（2027年1月1日掲載）｜Daiichi-TV NEWS NNN",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3VYaXN5LWlxMUZhSEN6N3hyeDIzb0pQMWVIOWFKLUhubEJzUzMwUk16X3NLVDA0eS1SZTVTUmlnZFk3TXR6Tm5WZTRPUloxblBTczl4WkpqcGJwc3N0dEI5dmRvdGZSVnFVeVFQRDZ5aDJTVzJBMTRFZ3RwS3MtampnWHhKUm8?oc=5",
+    "source": "日テレNEWS NNN",
+    "published_at": "2027-01-01T17:51:01+09:00"
    },
    {
     "title": "大賞は阪神の高橋遥人投手が受賞 第75回静岡新聞社・静岡放送スポーツ賞=静岡",
@@ -5891,6 +5933,12 @@
     "title": "手帳ユーザー必見！ ゼブラのボールペン「ブレンユー」に多色と極細が新ラインアップが登場（GetNavi web）",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQTZFdmg4TElaLTBSVTNrbEx5S3dJRGp3T2xlcmhoR3N0RVdJbTFjam12UEhiRUVSeTNVNHJGbUx6UThiSWdHdTkwQ0sxdTlKbGZTRHhSa0RkY1hHdWZLUTV6QWJRT0VRNlhYUkNtcFF0ZEpPeXlaSE5Ia1BXNFFlRUhId25PUlB0WHlHang5TzdpZw?oc=5",
     "source": "ｄメニューニュース",
+    "published_at": "2027-01-02T11:00:00+09:00"
+   },
+   {
+    "title": "【画像】手帳ユーザー必見！ ゼブラのボールペン「ブレンユー」に多色と極細が新ラインアップが登場 8/11",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05U0E4UUR2MVo3NHN1OWZJczlZVVZ6OWpjajBjYklVLTBsZEZnVkd6ZnE1VW96dDVBVWpoR2pRV1lWNEEwc0oxQTFta2NKUHU2Mnd1b2tVaTN1ektMcVpNdlZXWldjdzUtcWJQaHUzejVBWWNaRWFwdUF4czg?oc=5",
+    "source": "ライブドアニュース",
     "published_at": "2027-01-02T11:00:00+09:00"
    },
    {
