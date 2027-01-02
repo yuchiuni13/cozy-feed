@@ -1,8 +1,33 @@
 {
- "updated_at": "2027-01-02T20:06:41+09:00",
- "failed": [],
+ "updated_at": "2027-01-02T20:38:11+09:00",
+ "failed": [
+  "local"
+ ],
  "genres": {
   "game": [
+   {
+    "title": "Prime Video（アマプラ）1月配信まとめ。映画マリオ最新作『ザ・スーパーマリオギャラクシー・ムービー』1/2より見放題最速配信",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FYy1lQmhSNldtbGF0WEVMVFhmOHg3MzhfMnVpLTFkQjU4U21CU2R6MnN6Ym1zN3JnVzJ1ZE12UVMyRUN0Z3k5OF81a2tfekRKeXB1UldZUHJEUQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T20:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "FPSと見下ろし視点で孤島の旧研究施設を調査する探偵サバイバルホラー『Hydra – Poseidon’s conspiracy』がSteamウィンターセールで60％オフ",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tdEliV3AzN0YxS0loX1A1RFQ4cVpTZnkxcG5jQXJQSk5oellpOGhXQnloeEVoLXV1QkJNRmVFWTN1aGRVSFpTa0hlSGlnN2JfY3NMSlpOS0xPOVlwaWljUg?oc=5",
+    "source": "AppBank",
+    "published_at": "2027-01-02T20:10:00+09:00",
+    "tags": [
+     "sale"
+    ]
+   },
+   {
+    "title": "ExeCo、カニバリズムの要素を取り入れたターン制サバイバルダンジョンクローラー『Medium Rare』を1月15日にリリース",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaRUx1ZUU5MzlhS0VmU2ZIOGNVVXYzNWt6Wng5aGlhd0V5RHVKbG1OUE9kU3hVZVFQY2JnRU1rMVVaMW9S?oc=5",
+    "source": "gamebiz【ゲームビズ】",
+    "published_at": "2027-01-02T19:39:00+09:00",
+    "tags": []
+   },
    {
     "title": "壊れビルドで領土を奪うRTSローグライト『Territory Battle』が沼すぎる【電撃インディー#1606】",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iQ1VteHA4amlRUDR6UDB6MWxVWXZBSk9WcE5Rc21LSGNFaFhTVWdIWk45OEExRW5MODV3akdGT0ZjbWlHU0hKbEZVR0F3TUREcHdseTBzYlREdw?oc=5",
@@ -232,6 +257,13 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZ055T0FkMWJQdG5LaGRJc0xNTjVqMWFfS0R3SGpZLXVJeW01QWp1ZURpWjNPekVQY1BBa2IzR1ByRFNiRVhxclRMSDNOR0pDdUEtV0JxcEJ5UQ?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-02T13:12:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "デジモンストーリー タイムストレンジャー (Steam・PC)の関連情報",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWURKVmNxWll5akw5R1hWSjJDLVhtLWk5SHpaeTdkalR2VnJ5OVF0YlZVN05KTXN6eXNwR0xiQm1aUVhsSDdOaG5RdktiSkdfOV9SRGZDeWN0M1E?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-02T13:00:00+09:00",
     "tags": []
    },
    {
@@ -506,6 +538,15 @@
     "source": "ファミ通",
     "published_at": "2027-01-02T05:00:00+09:00",
     "tags": []
+   },
+   {
+    "title": "個人開発のインディーゲーム 尖った設定で人気拡大 (2027年1月2日掲載)",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxUE1hT1VhY1I2d0tpOUVVOFJ4b0tKUHpESmtXRWxXUTVfNUZCNW0wYi1ONmh2UU93N3hCWVFjcWQxang2bGhhT3ltY0FZclpMSXBPYkEzbU9wX2g4U0E?oc=5",
+    "source": "ライブドアニュース",
+    "published_at": "2027-01-02T05:00:00+09:00",
+    "tags": [
+     "indie"
+    ]
    },
    {
     "title": "画像ページ (4/7) PC版『ディアブロ』30周年。“ハクスラ”を浸透させた名作。多くのゲームファンが初体験のオンラインマルチプレイに激ハマりした【今日は何の日？】",
@@ -988,6 +1029,13 @@
     "url": "https://automaton-media.com/articles/newsjp/20270101-488077/",
     "source": "AUTOMATON",
     "published_at": "2027-01-01T13:55:32+09:00",
+    "tags": []
+   },
+   {
+    "title": "SteamにAiya Desire、探索ホラーとリズム戦を収録",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fUXE0M2RkSG9SOFlfa2dlZDI3bFB2V0ozYjNmX3NYYWFXZl9sOGNoV0l6blpCU3hXM1VhbHF1M2hHQ3FMdHBjcVgyRC1lY0ZnYVNXTXZ1aUtIVnFobXI0bHVn?oc=5",
+    "source": "とれまがニュース",
+    "published_at": "2027-01-01T13:50:51+09:00",
     "tags": []
    },
    {
@@ -1792,6 +1840,13 @@
     "url": "https://automaton-media.com/articles/newsjp/20270101-488048/",
     "source": "AUTOMATON",
     "published_at": "2027-01-01T01:22:17+09:00",
+    "tags": []
+   },
+   {
+    "title": "【幻想水滸伝スターリープ】課金のおすすめとやり方【幻水SP】",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsT1RqQ3I0bTZxaTE5S1ZSYUktV2VDbVRUZDgyMFdib1EyNVhSbDZ0V1ZqeXZ4M3Z4Y21meUVUUlZCRTZTRHkyZVB0dVYzaUVIdDdfSzhKa1p2aFdjVEdqcVJmaVRHNExlLThvR3lleTVzeWpWWXc?oc=5",
+    "source": "神ゲー攻略",
+    "published_at": "2027-01-01T01:19:38+09:00",
     "tags": []
    },
    {
@@ -2903,58 +2958,15 @@
     "source": "Yahoo!ニュース",
     "published_at": "2026-12-31T11:38:00+09:00",
     "tags": []
-   },
-   {
-    "title": "「1枚の地図とわずかな計器だけを使い、どれほどの緊迫感を生み出せるかに挑戦したかった」シンプル潜水艦シミュレーター『Silent Shark』【開発者インタビュー】",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FLWVkWFFWeG5VMjVrNVZTUWxOZnR2UTkteENHakNRZkptakFZV3BidW1mV3ZJVkpIb0JYbVNJZk5UZnFHTWRPRkd6Znpxb3NYY1NpU0VJc21TLTlyRGNJTVJvblItZw?oc=5",
-    "source": "Game*Spark",
-    "published_at": "2026-12-31T11:30:02+09:00",
-    "tags": []
-   },
-   {
-    "title": "先着100名“四魂の玉”を求めたPS『犬夜叉』RTA【メモリの無駄づかい】",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVB4UHZPRHpmdl9TeG1kdVIxZ3l6YWlpQ3ZYT3ZjVTdwekFKS0RPMUowT3ViRXdYN1VYaExzME9GZ0JvcV9STXpPaXFGSF9CN3pGM1E5VVlUQQ?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T11:30:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "アニメ『ロボット・ドリームズ』地上波初放送、本日（12/31）16時15分よりNHK Eテレで。NHK ONEでは同時・見逃し配信が実施",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uVmk3VGNJREVXaTR4dHh4ZFdPOEZRRHJEVUc4R3FvRE15N01IZ2lCTHM0eWFfbkp2RHNqYWZYLWF3QzZsb2IwSzI4aW1DMmNWUHlWNV9Bcw?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T11:30:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "【SCP】Dクラス職員として「サイト-13」を調査する協力型ホラーゲーム『SCP",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NUNKVlp1RFpfMGotN2NORk1pS2tXXzVkLWw1YmxHbE9qTzZsdVROV1kzcHdkWFZ5b2pURkpheTFjZktYMjJnRlJ1S1AzamhKbTcwdQ?oc=5",
-    "source": "ニコニコニュース",
-    "published_at": "2026-12-31T11:27:32+09:00",
-    "tags": []
-   },
-   {
-    "title": "[本日のSteam] 配信で人気の吹き替えゲーム、同時接続3万人突破の新記録",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tREdaam5JN3R1aEU2QTQ3elhQNXRqNUZoRlZvRWo1MWJYM0pMYXJFOWlnNnhBRDJ3LVpXU0VuQk13REFqYWhqaWwySUZKUEZKRmdIcFJPTXdldw?oc=5",
-    "source": "게임메카",
-    "published_at": "2026-12-31T11:21:14+09:00",
-    "tags": []
-   },
-   {
-    "title": "今年Steamの新作3万4,000本のうち「非常に好評」なゲームは185本",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zR19pV2VJc1B6V3dkWlQ0d0hIR2VYTU9HMFhwMU1tdkNzTEZaVjdtQ2QzUjhpLTNURkhXSFl5YUVXdEZJUW5yb01JcmxKRUVFaGV6TTQ0bWh2dw?oc=5",
-    "source": "게임메카",
-    "published_at": "2026-12-31T11:20:18+09:00",
-    "tags": []
-   },
-   {
-    "title": "【PS Plusフリープレイ】動物乱闘ゲーム『Party Animals（パーティーアニマルズ）』1/5より遊び放題に登場。アプデでカートレースなども楽しめる",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1elRld0tUakJKT0RFZi0wUDNFVXBwQmprUm9LemV0YkhjeVc0aUYyN2VSTzRjazhUNVFnYjBiOUVPeGtRSzAyYlFZdkgzblZjM0pRVkE4QQ?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T11:19:00+09:00",
-    "tags": []
    }
   ],
   "drama": [
+   {
+    "title": "Prime Video（アマプラ）1月配信まとめ。映画マリオ最新作『ザ・スーパーマリオギャラクシー・ムービー』1/2より見放題最速配信",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FYy1lQmhSNldtbGF0WEVMVFhmOHg3MzhfMnVpLTFkQjU4U21CU2R6MnN6Ym1zN3JnVzJ1ZE12UVMyRUN0Z3k5OF81a2tfekRKeXB1UldZUHJEUQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T20:30:00+09:00"
+   },
    {
     "title": "『スター・ウォーズ：アソーカ』シーズン2、ヘラとエズラの関係に変化？『反乱者たち』の“不完全燃焼”が解決か",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RS1hlZkVMRkIyYVFkbWEwcnFtT0xWcE9WZ0RuRzlYcWRiRDFGNFVzYjhtb2xsR09qMXZUcUNLUzk0Nk4ySzF1N1dSTE5TdnRK?oc=5",
@@ -3332,6 +3344,12 @@
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdWVkbEg1c1ViNjBtMmJEWjBhT0V5UHFEMnppbWlicTdQVEpiZjZIYk8xNHNNX2lDc3BUWEhEeUxTWmEzZ3hndlZxYko5OHQ1SE1N?oc=5",
     "source": "ファッションプレス",
     "published_at": "2027-01-01T11:19:47+09:00"
+   },
+   {
+    "title": "映画『クリスマス・キャロル／3人のゴーストたち』ジョニー・デップ主演、聖夜の旅を描くゴシックファンタジー",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xTlA3dm5xWTM0MlhLWXZEUG5tZnlKOU5sdGZQV2J6M2RfeTRsNWtETDVfWjhBS0JueURsdVEyWG5xaFRZWHZoSm5YUUMweUR0UDVN?oc=5",
+    "source": "ファッションプレス",
+    "published_at": "2027-01-01T11:08:43+09:00"
    },
    {
     "title": "2027年公開予定の実写化映画一覧、人気漫画・アニメや小説・ゲーム原作の注目作",
@@ -5714,6 +5732,12 @@
   ],
   "stationery": [
    {
+    "title": "ムーミンのステッカーが930枚も入った本が2,420円、手帳デコに使える『ムーミン デコれる ステッカーブック』",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwTEZoZXNYTGJmU3p1QVo1b3hhdFFpWWltQnNuSEhpUlBISllCaFA3QzlyeGZVQTNzcjJRcC1WU0tUQmVzSE5QSF9jV3BIRThKeVFLVFVyYm0yZ2RjTWNN0gFkQVVfeXFMT0Vybnl0em0yU1k3dXI3eDV5cHZ3Z1Z0OEZtNm80TndUU3lmSXItOEpPMkN3TjRiaTJQU2NYM0Q4RG1jRHRJem9FVHFnLS1tckpJZmRCTXBwUkJlcWVqeDJuY1R3Ug?oc=5",
+    "source": "えんウチ",
+    "published_at": "2027-01-02T20:00:00+09:00"
+   },
+   {
     "title": "今年こそ続けたい「手帳・日記・資格勉強の盲点」を埋めてくれたのは、コクヨの隠れた逸品でした",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14SWZzQ1pyV2cyWmF4Q05id28tSEQzSHBXNGxUZG9jTGx1TGhBM29FSURwdnBnNUE3Q1VlcGZpdDh6dkgxMVdqUWY1V2UzSVE?oc=5",
     "source": "ROOMIE（ルーミー）",
@@ -6006,6 +6030,12 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oVjBfUlAxNFk3VDYtUGFEM3NyeHJaeThycmJsNFRNYmU2Q1dubkZlODR4MnJITHJXb2ZGNXhwcHRSOWFSSExPS0hDLWhHQQ?oc=5",
     "source": "文マガ",
     "published_at": "2026-12-31T23:59:52+09:00"
+   },
+   {
+    "title": "＜画像4 / 30＞PLAZAで「スヌーピー」新作60点以上！注目のステーショナリー＆ランチグッズを紹介",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ2lmRmh6cURkVUFVY0RKRDhmMFQzcG1kRU1NYUxLaFROVi16aXA2M054ZlpGbXI1VWVHTkJjeV9BQzdtMmtvUGFUMkV2VDU1cDZtRUpJQXdFSlhVRGRPUUJoUllrXzJ3RzFHZ0FR?oc=5",
+    "source": "ウォーカープラス",
+    "published_at": "2026-12-31T23:27:17+09:00"
    },
    {
     "title": "画像7 / 21＞セリアで「ピングー」の最新グッズ発見！キッチン用品から文具、デコアイテムまでぜ～んぶ110円",
