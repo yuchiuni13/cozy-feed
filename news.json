@@ -1,8 +1,31 @@
 {
- "updated_at": "2027-01-02T15:14:10+09:00",
+ "updated_at": "2027-01-02T16:33:08+09:00",
  "failed": [],
  "genres": {
   "game": [
+   {
+    "title": "『ロックマン』『モンハン』から『プラグマタ』まで。カプコン所属クリエイターによる本気の年賀状が公開",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nMEVmZE5WMTd1QjlmblRHRFJOeGFxdTJKT3ktdGJWeG9VY18xaG9DWXVoblEwV3MxZTcxcXVXbjgtdXE0cFMzMXlWQ09ZNllJNzRxWm95TFotUQ?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T16:09:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "Steam冬セールで『バルダーズ・ゲート 3』と『エルデンリング』が売上トップ2に！発売3年超でも衰えぬ人気",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQaTFPQUljb01HSTNaLUhYbjBqSzlmX211ZmJINTFKNU45VHliUTZFYm53VjRPcVJlcURVWkRLTXlkTEhCMFdvQ25mR2IwZXlLUTQxNkRRZ3l0TjVqN1VwdGtNU3N2TFFVbFkzTFo1eXVEUEhzeEwzVUtGRQ?oc=5",
+    "source": "ニコニコニュース",
+    "published_at": "2027-01-02T16:06:13+09:00",
+    "tags": [
+     "sale"
+    ]
+   },
+   {
+    "title": "『ウマ娘』×ひらかたパークコラボの描き下ろしキービジュアルを公開！ 1/16より開催",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82ZGRvakZXSElwdEdpdHV3Sk5HZ1dHanZVcWZFQ0lqRjFSbHpqV1FnRkdDMTRYZFRLVVl0N3gyMnJQWWpfWmpoYi1qWXp3VDJiMm1zSXJnSUhTZw?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T15:46:00+09:00",
+    "tags": []
+   },
    {
     "title": "【バンドリ】『It's MyGO!!!!!』『Ave Mujica』全26話が期間限定で無料公開！",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YSi1hOUVMcG9GTUJxSDJwUTNnYmdGckJXdmcybkN1Zl9zU095U25JWWNrV0taTHZNMkxiVUZRT1I3V3pMNTdkX1pvMF9sV1lmMnZpaWh3eGlrQQ?oc=5",
@@ -15,6 +38,13 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2TWFNVVN4MW83VzRmY0ZCdWQ1X0kyalZFSEhMUDNsb2dCS2FBNzZGRDRVVzY1WE1XSXIyS0kydEpvMUJ0akxkQVZwdThzTjZ6TE9fc1QtUQ?oc=5",
     "source": "ファミ通",
     "published_at": "2027-01-02T15:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "『白銀の城』次なるストーリー展開を示唆する隠しイベントが発見される。“眠り姫”モチーフと噂される少女の、謎の行動",
+    "url": "https://automaton-media.com/articles/newsjp/20270102-488165/",
+    "source": "AUTOMATON",
+    "published_at": "2027-01-02T14:41:37+09:00",
     "tags": []
    },
    {
@@ -62,6 +92,13 @@
     "tags": []
    },
    {
+    "title": "『パズドラ』放置ゲーム『タスクバー＆ドラゴンズ』継続的に“1万人”に遊ばれ、年末年始のSteamで存在感示す。山本Pは「TOP10入り」目指す宣言",
+    "url": "https://automaton-media.com/articles/newsjp/20270102-488158/",
+    "source": "AUTOMATON",
+    "published_at": "2027-01-02T12:38:04+09:00",
+    "tags": []
+   },
+   {
     "title": "高評価VRゲーム『バットマン：アーカム・シャドウ』開発元のカモフラージュがMetaから独立して再始動。第1弾タイトルはMQ3版『ルミネス アライズ』",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zcW1aS1BiQ1F3WkppMjVDS3ZFaXBzTW5adWJyTW9NdER0VDZibV8wUVhEVVBqNVJaUjhDY1VndFpKUXBCaWhJWVVuMUtsQkhod1FBYnc2OUxiQQ?oc=5",
     "source": "ファミ通",
@@ -73,6 +110,20 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lcXc3NGFuN3AxaFdwemd1N0ZzUE1QRjNvbE4yMk5vei0tTG1JSllJMk81YkR4clpwN3llMVNZTlJTNkhmU19oVHZJTWYxUlBZX2hjQlRXMHBPdw?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-02T12:27:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (18/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwYWR4di1oejh1OHdWTmxod2FocTlRbmtIbGk1ck5tSXkzb00yWUN3ZzM4bEVITWRIX3J3WW4wRTc1bF9TOWN6S3VIWHVaVzdvTUI3SFBYYXdMNnlNbElXYXlMbTFaRHBVSWc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-02T12:18:28+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (11/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwWUd1TUV4QzJ1SDN5OUZNX2psdXo1dm1MdGlzX19tc2I3ajZuMkFaM05jb1dDTUNSM3NXdUxXVzFzWjdaQ0l1NnZzUjJjRXJodlJqdTcwWEFVelVjUS1IaExEWFdiUVdlVXc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-02T12:17:34+09:00",
     "tags": []
    },
    {
@@ -208,6 +259,13 @@
     "tags": [
      "sale"
     ]
+   },
+   {
+    "title": "『スプラトゥーン』公式アカウントが投稿した動画に「4」という数字があると話題に。続編の匂わせか、集団幻覚か",
+    "url": "https://automaton-media.com/articles/newsjp/spla-20260102-488132/",
+    "source": "AUTOMATON",
+    "published_at": "2027-01-02T10:14:49+09:00",
+    "tags": []
    },
    {
     "title": "『あらいぐまラスカル』本日2027年1月2日で放送開始50周年！ アニメ無料配信や初の画集、ぬいぐるみなど企画続々",
@@ -1028,6 +1086,41 @@
     "tags": []
    },
    {
+    "title": "画像ページ (20/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0SjJCZWFiT3F3OUJyY1p0VzB4Slo2UE1HQjVTeEZfXzJ0N2VGSzc4Q0NNcGtkOVhXWWlLTGJWR21EZHNjSHVYU2FSZ0k3SEpsdGNyTTFXeEtaWjIxeU9Dd1V5UjNBNlhZclE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T12:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (16/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CbS14Q2F6c3hHaXgyUWVRV0hyXzVJVFhyZjNDcXVkeG1aNHdJd0t0VWdYdjgzM1hBUXI4YnZEZlJyUUNNdkViYmloU0tOZXVpWXhVV0V4SVI5SFlyWk1CYnRCc0VQWkdQdmc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T12:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (9/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4R2hILTY4OW9MV3NiakdweGQzMHlocUxPQ24wRjdKOGNzeWNRbzFQYk5vNmhiRzFNZ0tpVTA1UWRJRDllVnhrVWdpeGJIZ2RRdS11VUkzR3FmWDVyVldvVWtUWXVtQVE3enc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T12:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (24/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QMjQtX2NrXzN6MjZSZ29MODdDdUVxU253THJFbk0wX1RPcVF6ZnlIcWxCWHZZc1dOX2J5OGUyYTJEQTdsN2FaVmxtNjRNazFvLTFWRkpoOGlLTzJIaFh5N0lCZ2xEeFFWbEE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T12:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (21/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RaVpLclBOb2RYMXBjZzZITUU3SUEyaEt1MVBRRm41WmRyQkFwUG9TZlgyQU50NlhVSlZjNTVWM191anBOaVY4TVo1VXVMTjZpUXkwMnFGVGFlTlVwb19pMXRyN3BoWGlzUUE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T12:00:00+09:00",
+    "tags": []
+   },
+   {
     "title": "『ポケモンBW』Nの「サヨナラ……！」が忘れられない理由【メモリの無駄づかい】",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mUHpSbVBFU0JNT0NEZ2JGajhwTUNLU3FVckJaWUVaamY0cUl5Qk1GQ0VnOVR5LTZOYkhNYVBXalJPakdQdHl6cGIzdmtFdkJ1MHo5OVhnc19HZw?oc=5",
     "source": "電撃オンライン",
@@ -1090,6 +1183,27 @@
    {
     "title": "画像ページ (15/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SYkd0RGxxN280T2hRY0t2M1lrYUd5UFA3WG91SEVYZE5UMjRadVZ0NUZNWnk4NDRlQWVqQ2tDdUdaeDBmUnlSaDg0cXpaMmVGX0ZZSGtWdmo5TUlVMHhWNmxqMjdyTUttN1E?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T11:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (2/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ua2pQUHNza1N0YU81RjhhcWE4UHBYMVlvQXJYOGc4eTlHX19uVGtFM0NnRjhFVGZCMERYcDdQOGRFamFuVXh4Y3d0N2l5Y3BqemlCSVFocjgzemZTMzUxdEFKR3RXbGpyemc?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T11:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (3/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kZzI3RFJjT1k5dmpDMU8wdDd2MUtobGI1NFc1YTlPWlJMWDZYdjh5MjlvSmJnU0xES2tlMzA4b1VhRGJkdlBnUzRVVm5KdHV3QUNSWDhwWklscXRPWnY0ZnpGbjUyUDNQY3c?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T11:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (5/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OFpYVnVmdzRpQnMxNHQwUmlSQzExRUl2YkFoRVp3UDRndWx4RGREU25HemdKQWtzS2xRVHVVQVQ3UldLaEFKNGJURUl1TENpRW1IUXBRWUsxekg3WC1halY4NThlMFFocEE?oc=5",
     "source": "ファミ通",
     "published_at": "2027-01-01T11:30:00+09:00",
     "tags": []
@@ -2840,132 +2954,6 @@
     "tags": [
      "indie"
     ]
-   },
-   {
-    "title": "『テイルズ オブ デスティニー』が発売された日。シリーズ2作目にしてボイス量と派手なバトルで魅了した名作RPG【今日は何の日？】",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFWXhUcW96T0IxNkZPNnhjU2lRNjUzWlRmZjRnV3Vxem5aY2k0OUVnSTQ2SnlxUFV6U3IyVXA4ajFEMW5QT1hMNTZINVpKQklCUzd3cjYyRWJZZEY5ZXdNNE5sN05OQkxmWnc?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T03:38:19+09:00",
-    "tags": []
-   },
-   {
-    "title": "トップハンター (Wii)の関連情報",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MLUtGQlljNlJMLVhOelltcm9VVWNRRUs1aFFJNVZXb3p1YU04OWV3UTRoUjFkdEotNEt2OTBSSFFHTTN4ZnpWX2pGd2wtWXc3ZlIwdVVvS1ppaFE?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T03:00:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "Re:Rise（リライズ）初売りセール2027｜99,800円から選べるゲーミングPC全12モデル｜haku|白デスク",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5dHpUdzdiZzM4ZE13Y1MxMjNJQ1ZmMkFkZ0ZDWVJpM0dKVGlJbG1HcVp1OHhLOGR1VDByTTJKdHVQSFJGc2R5VGlPdno5ek0?oc=5",
-    "source": "note",
-    "published_at": "2026-12-31T02:26:22+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "【にじさんじ】エリー・コニファー、1月4日より無期限活動休止。卒業ではなく、手術を受けるためとのこと",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BTG9wTnVqQzAwVnFYZ0E1cUFDSHl4ZmRDaHYwdlRnY2tsVzV5S0ktQTd5aHhoT2pkcWRzT2RwZEVrNzVORTBVR2FrZmhKdXRQd3FCNDNzSUJaZw?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T02:10:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "「Amazonブラックフライデー」先行セールでゲームが安い！『FF7 リバース』や『龍が如く』などスイッチ2・PS5・Steam向けソフトがお買い得に",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN09EcmJHcV94bUN1bnRwYkJnb2V6QTNjM3diSTlXbEowQ1k5U0xsUEZLdVNDT2FIRUFhcVZoaGRxVVdzYTFGZUtmcFQzNmV1N1ltRG1pbUJsdlJPdTMyLUk3R0NxXzJKaG03VzkxY3VzbDIxMVdvak9QanJ4d3RRQV9LZzR0Sko2dThz0gGHAUFVX3lxTE1xTVdGUk1MbzZveHNoZ1QtSnVvWnN0R2xPMUllZU05UzcwNktBQmItVk04V3YwWWo3alhfOXhZN1RWb2ZjUERFVUJtY01TbHQ4bzdsUWJfX3d4eHc2SFBmUHZINXJINjZlYkpFd3liSXdOVldCdDlpcmMyMkVRWVZnV2lvSVUxYw?oc=5",
-    "source": "ｄメニューニュース",
-    "published_at": "2026-12-31T01:25:58+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "ヤドカリソウルライク『Another Crab’s Treasure』が24時間限定で無料配布中、Epic Gamesストアにて。定価3300円の人気ゲーム",
-    "url": "https://automaton-media.com/articles/newsjp/20261231-487913/",
-    "source": "AUTOMATON",
-    "published_at": "2026-12-31T01:00:13+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "【3,300円→0円】主役がヤドカリの高評価ソウルライクACT『Another Crab's Treasure』ホリデーセール中のEpic Gamesストアにて12月31日まで",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5UDhNbFBhWDdMZi02TDhLd18tajNwWVdLdkc4X1pjTkR0UUZlSHZtdWhNaDQ2QmxnSVczRkxLMm42VXNLa1hxajk0VnhwWHZZMENUZXkyZmxJT1hDVGxyYS0yMW5DUQ?oc=5",
-    "source": "Game*Spark",
-    "published_at": "2026-12-31T01:00:05+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "【3,300円→0円】主役がヤドカリの高評価ソウルライクACT『Another Crab's Treasure』ホリデーセール中のEpic Gamesストアにて12月31日まで 5枚目の写真・画像",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Dc3ZIV1QwY044YWpXY0R5WWZfeFl0ZWNCTHhHVHNwNzU4V2FsVk8wVHktb05mbXQ4Y29oRlV0Ynhjc2gtYVdVR0U4ZkhkNk51c0JpbjBMdWpfazNzQVFBQVNCVUhEblNBeHZFU2k0cm9GVVRD?oc=5",
-    "source": "Game*Spark",
-    "published_at": "2026-12-31T01:00:05+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "【2,570円→0円】4人協力プレイ対応サバイバルACT『The Survivalists』ホリデーセール中のEpic Gamesストアにて12月30日まで無料配布",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03ZjR6bVprZUstWVRyeHpUR1BEc2h0dHVHNkxhWkdHajMtclFpS3B6UFF1ZjZQYk1WX1ZfajgtaVdKd3FBemhGYVI5ZnVramY3amF0Ui1rY2x6X0Y5X2VV?oc=5",
-    "source": "千葉テレビ放送株式会社",
-    "published_at": "2026-12-31T00:48:40+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "画像ページ (2/7) PC版『ディアブロ』30周年。“ハクスラ”を浸透させた名作。多くのゲームファンが初体験のオンラインマルチプレイに激ハマりした【今日は何の日？】",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVUJpbVRHVzl5VjlZRHlHVXkzOG5QWkl5eUFESHBNelF1UTBoUDZrZFdSYUVmUVlLSUZPY2hZUk45NVgyazJOZXNBZUhkTG9Cd0taQ2xLV1lLb09ySWFjcHpaTGE4ZlIwU3c?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T00:12:30+09:00",
-    "tags": []
-   },
-   {
-    "title": "画像ページ (2/10) 【コミケ109】2日目コスプレ速報。『ゼルダの伝説』リンクの凛とした瞳に吸い込まれそう。『キングダム』楊端和の勇ましさも『チー付与』マーガレットのジト目もすばらしい",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTVppalNNenZteU9VOWtIRUt2cHUzRGVwOXlpV2RELWNaWl8tdlVTbTJ0aWNZZmlfcjhpZXNlaWlqUVhfcmNHY0N5eTJqTWp5Yjk5XzdvTGNtTUpQZkVfSFJ6Q0U4aWpGekE?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T00:12:09+09:00",
-    "tags": []
-   },
-   {
-    "title": "RTX 5090搭載PCが25万5000円引き！ パソコンショップSEVEN大晦日セール",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SaE1oZWpsTnpSRGJUZFVYMHg0cnFpVzBNQUlJSTNLa2NJVGZvS2doSktPdmlnYjJ4bkxCNjNHWnZMUVpSWnpmTWE2cm9DZ2xTbkhoOA?oc=5",
-    "source": "ニコニコニュース",
-    "published_at": "2026-12-31T00:12:08+09:00",
-    "tags": [
-     "sale"
-    ]
-   },
-   {
-    "title": "『Clustertruck』のゲーム紹介【最新情報まとめ】",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xLTgzNVpJeHBmYUdpTlk0MU15Rmc4ajBnVG51NVltTHZrMmxSYXo2cDBLVHFPWkpKNEZFS2RvZXhvdXhJNzhr?oc=5",
-    "source": "GameWith",
-    "published_at": "2026-12-31T00:01:27+09:00",
-    "tags": []
-   },
-   {
-    "title": "PC版『ディアブロ』30周年。“ハクスラ”を浸透させた名作。多くのゲームファンが初体験のオンラインマルチプレイに激ハマりした【今日は何の日？】",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1YTBRZnlfZWhLYUFpRGlfS3pMM0NOS0VSZHYxTjBhTjZTYnhjUll6SDBSR2FxVVFySXhFVllLQ2ppRjN2VUhOXzBVODNxMWtCY1g3OEFLRQ?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T00:00:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "“ウメハラ”初の単独長編ドキュメンタリー映画『ReBEAST』が公開延期。2027年1月29日から「2027年公開予定」に変更",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TTm5OUXItSkE2SnFOSHFCMjRfdHdVdFd2LTYyUjVXNXplQ2VqMDBzWHlGWFZkbEdyQk5hZzhsOEtNMmcxWUFLVENqTVlKd1k4RTduNzVWRk8?oc=5",
-    "source": "電ファミニコゲーマー",
-    "published_at": "2026-12-30T23:49:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "【コミケ109】2日目コスプレ速報。『ゼルダの伝説』リンクの凛とした瞳に吸い込まれそう。『キングダム』楊端和の勇ましさも『チー付与』マーガレットのジト目もすばらしい",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WMEhNVkRUTTh2eURab3VQaG9rMThqZkZ5b0s0dHdZOHd3a295MkZncmtadlJXdDR0MDdjeUJxOXpzTkJiYjdJWGowY281MHNZdkIyc0FFbw?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-30T23:44:00+09:00",
-    "tags": []
    }
   ],
   "drama": [
@@ -3250,6 +3238,12 @@
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95d2EtZ3F3c29yTzZqUUFKdUF4NVMwUFloSV9DVFZ5ZEs4YlljNW5IeThQOW5LZDBYcTZkZTJtc0NZUlM0?oc=5",
     "source": "映画.com",
     "published_at": "2027-01-01T11:29:24+09:00"
+   },
+   {
+    "title": "映画『不可抗力のI LOVE YOU』野村康太×上坂樹里、愛重め彼氏と平穏主義ヒロインの秘密の恋",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdWVkbEg1c1ViNjBtMmJEWjBhT0V5UHFEMnppbWlicTdQVEpiZjZIYk8xNHNNX2lDc3BUWEhEeUxTWmEzZ3hndlZxYko5OHQ1SE1N?oc=5",
+    "source": "ファッションプレス",
+    "published_at": "2027-01-01T11:19:47+09:00"
    },
    {
     "title": "2027年公開予定の実写化映画一覧、人気漫画・アニメや小説・ゲーム原作の注目作",
@@ -3836,6 +3830,12 @@
   ],
   "local": [
    {
+    "title": "1月末で閉店の静岡パルコ“最後”の初売り 開店前に1800人以上の長い列 20分前倒しでオープン",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42VlphdjRVV2RGRm5TYTM3MFZTQU1Ub3hQdUhlWmlxNFlFeV9vTXo2MzRvSkFpR1gyaFR2N2t4b0xDU0hrMVpQTURMUk50UQ?oc=5",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-02T16:06:00+09:00"
+   },
+   {
     "title": "【速報】静岡で初雪観測、平年より4日早く＝静岡県",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56X1Y1RFZDSzFFZzA3WkJzbTJEY0Exc04yWWFNSkJFc2tZOHlRSjBwMjFWWXJXc2tDQVUwZC1yUXFWUU5TT1o4ajAwak1vTHhVNDJTVzVpblRQWElLWjRwS19wMzFCX1o0OW82eWx3?oc=5",
     "source": "au Webポータル",
@@ -4190,6 +4190,12 @@
     "published_at": "2027-01-01T17:00:00+09:00"
    },
    {
+    "title": "82年ぶりの震度5弱から1か月…浜松市民調査で7割超が防災意識に変化 ホームセンターでは簡易トイレなど売り上げ増【わたしの防災】",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LLUR5SGxvMjVEY05UZWxOcVhGQ3lKN05CTl83SGtkRVJOS0VLQVlta3RrR0J6RVhKaUQ2UTMxT01jWWprc0ZFS1djOC1yZndiWU4tUUFnOHd2MkYyeEl1ZVpSSVNWLWxuMXNWNkgwS3VkV01qclcxR9IBdEFVX3lxTE1Sdm50WFA1eHZzU3pnbVBGUDM1c3hUQlNXc0ZFTlVzckJhWFZiZDF2b2xSMFZrUXBvYUNQRFpBUTBsYS1DeHFwblJNZVpJSjRzNUlZejNHb1dmUFhYR1ZSeXRqWDBaM0FNXzAxYzZoNE8yZktk?oc=5",
+    "source": "ｄメニューニュース",
+    "published_at": "2027-01-01T16:55:08+09:00"
+   },
+   {
     "title": "【静岡県2店舗目】岡山発全国に30店舗を展開のローストチキンのテイクアウト専門店「鳥周」が令和8年12月7日(月)に駿東郡長泉町で『鳥周静岡長泉店』をオープン！",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sX1FsLWJlLTNldlZWT2NQcVV2WVVjUEQ4aElVQ0dXRnMzOTlmTzVrNjg4dVlGLVpTaUlmOXNIWjZXd2dYeE5OdzFuN2dDVjlzWW1YV3J0OUk2YW1rWjNtQmN4WDJERkk2bjBsdnlyYmE?oc=5",
     "source": "山陽新聞",
@@ -4242,6 +4248,12 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lcWxTVkV3bFhyMUxMWlRPazJaVFFqTzdESUkwbWxwTmg1SnBxRkx1SDBZcng2QmRORTBHZkJIdWJhMnFpWTRWc0E0Vk1IQQ?oc=5",
     "source": "静岡新聞DIGITAL",
     "published_at": "2027-01-01T14:30:00+09:00"
+   },
+   {
+    "title": "震度2 宮城県沖 2027年01月01日14:00ごろ 地震詳細 | 静岡のニュース | SBSNEWS | 静岡放送",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUm9USmpmOXJPWGd6Xy1vWTl2bmhweUtZV2trTzAxNFkyazNwTy1QQVRuX3F6R2FWYzNOa0tId0lOa0NtX3RibG9mSGdNTENmaHZQZlFHS2llVlhadmNPUy1RbUhTSU5oN0lzcTllY3lRNVY4X1l0N04ycWNScmZVVHFSX21oTk0?oc=5",
+    "source": "TBS NEWS DIG",
+    "published_at": "2027-01-01T14:06:47+09:00"
    },
    {
     "title": "【続報】米子市で母屋と離れから激しい炎…１人と連絡取れず　現場近くの国道が一時通行止め（鳥取）",
@@ -4320,6 +4332,12 @@
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54OTlMU0xSRlVEOUxfc292V2E4eU90MExVd2YyNVUtX3lJYWt0c1RUVTk1aTdRUXhsSWZRMDZRd3NVRFBMb3ZuS2dySEZnbG9R?oc=5",
     "source": "Yahoo!ニュース",
     "published_at": "2027-01-01T11:51:48+09:00"
+   },
+   {
+    "title": "祭りで次々と人が死ぬ…それでもなぜ「やめられない」？ 警察も「規制は難しい」、その背景にある事情とは",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xUlhkYjltaXp0NExTb0E1QUV2ZmNCbW5wUFF0Qy0zcmQzSTBzOHF1cnB1TUJGcjAweGZBZXBSeUkyS1REeTB2eXBhMThrQQ?oc=5",
+    "source": "静岡新聞DIGITAL",
+    "published_at": "2027-01-01T11:30:00+09:00"
    },
    {
     "title": "2027年にオープン＆営業終了予定の商業施設・百貨店まとめ",
@@ -4424,6 +4442,12 @@
     "published_at": "2027-01-01T09:17:00+09:00"
    },
    {
+    "title": "ベトナムのテトは人々を結びつける。",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZREF4b2c5RW9OcHE3aU43SHIxeURGSVhKUzNWRDFZQ0pXSTAyb2lzZksxY1MxNnl4aFlwYnRmaVpwTEpNQ2JvSWt4Y1FmUmNtVTBRcA?oc=5",
+    "source": "Vietnam.vn",
+    "published_at": "2027-01-01T08:48:51+09:00"
+   },
+   {
     "title": "列車に遅れや運休恐れ JR東日本、大雪や強風予報に伴い",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5YnN1WHJpVkpSS1lYdTBTWUJERms3QmNaa1NEMEdVSlVBblNwaXlJR0NvUkhScVFjdGNuUThTa3A5UzFUdV90cFhNVQ?oc=5",
     "source": "47NEWS",
@@ -4434,6 +4458,12 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05a3BSdldYRVNWdHVTMFJsV2dvTERETHVna1lzSGdIN3I5ME5mTmJvblpfTzVBVG0yVXFhc2szOThwUzdmZjR2UEE0SGt0OThKYTBJazRUZ3VBcVZsWVRQTmtEOF9QYThPYWc?oc=5",
     "source": "ウォーカープラス",
     "published_at": "2027-01-01T08:01:53+09:00"
+   },
+   {
+    "title": "【イベントレポート】約12,000人が歌舞伎町で新年を祝福！「NEW YEAR’S EVE KABUKICHO 2027」",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wTGl5Sl90T095R1pIRDI3aDZxSzltTXA2azRSQVhnUGpidGdYZGZ4aUhObWQ5Q2ZhWmtRNE1aakE1c0E5VTd0a1liUlJhSnJ6ejN1ZUZ3STFBTDRnek9aY05yOGdfVFFhc180b1VJZDNuRkpKSW5MVHVESQ?oc=5",
+    "source": "産経ニュース",
+    "published_at": "2027-01-01T08:00:38+09:00"
    },
    {
     "title": "【下田海中水族館】ペンギンも参拝！？下田海中水族館でお正月限定のイベントを開催！2027 年1 月1 日（金・祝）～1 月3 日（日）",
@@ -5554,6 +5584,12 @@
     "published_at": "2027-01-02T01:06:38+09:00"
    },
    {
+    "title": "画像18 / 21＞セリアで「ピングー」の最新グッズ発見！キッチン用品から文具、デコアイテムまでぜ～んぶ110円",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KTVNWNVg5bDNreXNWRndrenBQYUNZNjhTN0cwWGx5ZjhJclBIblViX1ZGZE9YZmtqNFZ1MkI5WFc3V3p0Y3gtSW1KZlNWZDMweXFNdXIxbUhDN1hLTUhvaDhLUWNySWlhMEZxcVRn?oc=5",
+    "source": "ウォーカープラス",
+    "published_at": "2027-01-02T00:13:01+09:00"
+   },
+   {
     "title": "画像9 / 25＞マイメロディやキキララの牛乳パック形ケースがかわいい！サンリオの“ショッピング風文房具”4選",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tUlpYOWttLWVyY2w0R3FjaVZuaVBycWRkQ1B5VnZQSmRBSEtySnNNek8ycWtmR3kzZ2pFbk9BYXdLYkpQRHRMcGpWNXFZd0V2dVpYRHJuSktnVUstZ0R0RjlqWHNHVE5CSmh4UEpB?oc=5",
     "source": "ウォーカープラス",
@@ -5576,6 +5612,12 @@
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORFIwdVQtcnA4NmJlX25DLTRRYW9aQlB5TlMtVFBsTFJWTTRoWThCUF92Qk1lc1M5R0M0YngtX3hMajhkQlJqRVJOWjZzRmNUN2ZaV18tYUpvbnRtdmtFV1RWZ0FnaDdlVk9meFhB?oc=5",
     "source": "ウォーカープラス",
     "published_at": "2027-01-01T22:21:57+09:00"
+   },
+   {
+    "title": "画像56 / 58＞スヌーピーデザインのステーショナリーシリーズに新コレクション！バラエティ豊富なアイテムをチェック",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wWDdhQjdUYUZsam15UkNqMWE1aEstd1d5NXFXT0E5UzdRMklUYTJxWmI2WVdDSWtqYW42ZDlHc1lrUG1Iay04clJSV0VWV1BUUi1wd2EzbWZJX3pmV3NPeHk1UkhRTzhlUnBpenNR?oc=5",
+    "source": "ウォーカープラス",
+    "published_at": "2027-01-01T20:30:22+09:00"
    },
    {
     "title": "「もうひとつ欲しい」3COINSの新作\"スマート人感センサーライト\"が好評。USB充電＆マグネット式で使いやすい",
@@ -5762,6 +5804,12 @@
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VRWFCN3J4UUhFUzEtczZxMHpIb0FmR290bHRNeGhzUGFEb2xhWEhSRVQtV3pabTNCYXR1cm9KVXNPeThFUmpwUWQwNGFRY1l5ZFB1ZEdB0gFbQVVfeXFMTm5GMGh0czRSUXVkMFBTekR3UVBoZXJCT29sRlRGZ2xFaDVrWGlWWkozZlNOQXFxNmZxOW8ydUcwSHpoZDQ1S3NETjY3bVZnV0sxRGZfZnEzaUpGYw?oc=5",
     "source": "ウォーカープラス",
     "published_at": "2026-12-31T20:23:50+09:00"
+   },
+   {
+    "title": "＜画像28 / 54＞サンリオキャラクターの2021年手帳を徹底紹介！用途別のおすすめや関連グッズも",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yT2VtQS1KOEZ3aHBNM2YwZXhuaVN1ZE9pbUVNWkRxOGxwVk1Ed0VGRWxreGpWbDAzNlR2UWtIeGtKOUtwOWpWZGtSX3VITHZuWnhhU2ZOamJnemg4VnBpZDJ0am90OWo2OEc3MHhn?oc=5",
+    "source": "ウォーカープラス",
+    "published_at": "2026-12-31T20:23:33+09:00"
    },
    {
     "title": "＜画像4 / 34＞PLAZAで「スヌーピー」新作60点以上！注目のステーショナリー＆ランチグッズを紹介",

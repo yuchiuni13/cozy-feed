@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:14:09+09:00",
+  "updated_at": "2027-01-02T16:33:08+09:00",
   "failed": [],
   "channels": [
     {
@@ -318,7 +318,14 @@
       "handle": "@dkomusubi",
       "name": "ドコムスチャンネル",
       "live": null,
-      "upcoming": [],
+      "upcoming": [
+        {
+          "title": "編集担当で実の弟「やさしいゾウ」と対談2027",
+          "url": "https://www.youtube.com/watch?v=JoZkl18_S9g",
+          "starts_at": "2027-01-02T19:00:00+09:00",
+          "thumbnail_url": "https://i.ytimg.com/vi/JoZkl18_S9g/mqdefault.jpg"
+        }
+      ],
       "videos": [
         {
           "video_id": "7lISVOLJD1I",
