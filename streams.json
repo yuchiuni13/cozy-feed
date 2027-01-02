@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:18:15+09:00",
+  "updated_at": "2027-01-02T13:23:07+09:00",
   "failed": [],
   "channels": [
     {
@@ -197,7 +197,14 @@
       "handle": "@anijyagame",
       "name": "兄者のゲーム事務所",
       "live": null,
-      "upcoming": [],
+      "upcoming": [
+        {
+          "title": "#2【整備工場シミュレーション】兄者 & イェポンの「WORKS: Motorsport Factory」【2BRO.】",
+          "url": "https://www.youtube.com/watch?v=R3azH2kJDGk",
+          "starts_at": "2027-01-02T18:00:00+09:00",
+          "thumbnail_url": "https://i.ytimg.com/vi/R3azH2kJDGk/mqdefault.jpg"
+        }
+      ],
       "videos": [
         {
           "video_id": "UeVOKOyA55Y",
