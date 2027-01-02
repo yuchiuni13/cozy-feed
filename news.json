@@ -1,11 +1,17 @@
 {
- "updated_at": "2027-01-03T00:13:05+09:00",
+ "updated_at": "2027-01-03T01:06:15+09:00",
  "failed": [
-  "drama",
-  "ファミ通"
+  "drama"
  ],
  "genres": {
   "game": [
+   {
+    "title": "『がんばれゴエモン外伝2 天下の財宝』35周年。賞金1億両をめぐる大冒険と、コマンド式RPGならではの楽しさが詰まったシリーズ外伝第2弾【今日は何の日？】",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BaXVuU0tzSDZaaW9VWUhQaEw5N2pzNnVWM1o1N2R6Q3BVbG4yOGNOUFJ4bFV2dWVmczRvbURXVTFjVTN6dkpLUTFDVXZoZENvSkNGMDhCbw?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-03T00:00:00+09:00",
+    "tags": []
+   },
    {
     "title": "個人開発者のハリー氏、新作ハイウェイレースゲーム『BAYLINE(ベイライン)』のiPhone版をリリース",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LSXBGWlI2cjhGVHBWaHdtbWRVc3dlbU1WekkyRnUxQ1RLRzlITXJ1ZjFTcnF4WU9BUEhoM0Y3VHBfU3lm?oc=5",
@@ -288,6 +294,13 @@
     "url": "https://automaton-media.com/articles/newsjp/20270102-488165/",
     "source": "AUTOMATON",
     "published_at": "2027-01-02T14:41:37+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像1/1＞謹賀新年！ 『テイルズ』シリーズくじが公開。あなたのラッキーアイテム&タイトルは？",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80M0RmMG55LWxyTklYS2NBRVFfVEJCdkowdXhsZmNkYXprWFZaeUhZU0N5V3drdDRHaHZ4N1hBMVI3YlVxYkxOTXluQ1JFdGdEc0otUXFoQy1BUnZjUDNPZ0tETGVmamZYMUR4Tg?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T14:31:00+09:00",
     "tags": []
    },
    {
@@ -596,6 +609,15 @@
    {
     "title": "Kindleで『天幕のジャードゥーガル』が全巻実質半額セール中！",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9saU5wNENMT2Z4anJKeFJXUHgyRDRPR2dhUDVCN1JxSVYyajdDMklIdDZqNXpSWWdYc0xGLThrcGFUU3VCc2dqdWxBbjU5SnRQQXlzcHZ3TnRwdw?oc=5",
+    "source": "電撃オンライン",
+    "published_at": "2027-01-02T07:15:00+09:00",
+    "tags": [
+     "sale"
+    ]
+   },
+   {
+    "title": "画像1/2＞Kindleで『天幕のジャードゥーガル』が全巻実質半額セール中！",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uRUNFVVplc0Y0Z21LYVZkS0xxRkRvanRUTTZVOVJ1NWxYZk9SM25PZTEta2R5S0ZIU1k3NTBrQVlyZmJHVllyTTJTalY4bkZtYmpqMTBMSjVPU29yakFfbFNKRGZfWHBBZTdNbg?oc=5",
     "source": "電撃オンライン",
     "published_at": "2027-01-02T07:15:00+09:00",
     "tags": [
@@ -976,6 +998,13 @@
     "title": "画像1/5＞完全新作ゲーム『五等分の花嫁 クインテットメモリアル』制作決定。10周年企画が一挙解禁",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIakh6ME1tRXU0Y2tXUUE1VmRvWkVPU3lIOWRKSDluMDdUS0pkTmtHdGtXS0IwVEVNaXZsZk9VMUgwckpKUHdWVS1XZzFlY1dVcXRwLVRObVF5UzdDUEtjcGdVVHZBVVoyLU5uUA?oc=5",
     "source": "電撃オンライン",
+    "published_at": "2027-01-01T17:00:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "ウイニングポスト ドリームス (Switch)のレビュー・評価・感想",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96WTdxVE14LXJzQ252TXFhM1dWdENHWFJsQkM2NlFNTHNacF8yTG4zN1AtZ3BJcy1sN1h6VmE1c2ZKd3BhY2dPUlpTX2RCMW5jNkJpaWhpb1c0OHNE?oc=5",
+    "source": "ファミ通",
     "published_at": "2027-01-01T17:00:00+09:00",
     "tags": []
    },
@@ -1466,6 +1495,15 @@
     "tags": []
    },
    {
+    "title": "画像ページ (10/10) 【Kindleで実質半額】『おっさん剣聖』『僕ヤバ』『入間くん』『シグルイ』が50％ポイント還元【漫画セール情報】",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ncVF1a3N1ZE1pT0V5SFVnRjU0UW5tcmhTYTlHM2dvcTdFQm5lYXlGUFdoM0NnSmZZYnFhd2RNQk5OSUgxRHhSRFJEOXhFc24wNF9wZGp0a0o0REc2STc0bUhDMXVBd3BJWUE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T12:00:00+09:00",
+    "tags": [
+     "sale"
+    ]
+   },
+   {
     "title": "『ポケモンBW』Nの「サヨナラ……！」が忘れられない理由【メモリの無駄づかい】",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mUHpSbVBFU0JNT0NEZ2JGajhwTUNLU3FVckJaWUVaamY0cUl5Qk1GQ0VnOVR5LTZOYkhNYVBXalJPakdQdHl6cGIzdmtFdkJ1MHo5OVhnc19HZw?oc=5",
     "source": "電撃オンライン",
@@ -1549,6 +1587,13 @@
    {
     "title": "画像ページ (5/25) 2027年発売予定のSwitch/Switch2新作ゲーム25選。『ポケモン ウインド・ウェーブ』『星のカービィ ワールドビヨンド』『メトロイド ラヴェナス』『ダスクブラッド』など",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OFpYVnVmdzRpQnMxNHQwUmlSQzExRUl2YkFoRVp3UDRndWx4RGREU25HemdKQWtzS2xRVHVVQVQ3UldLaEFKNGJURUl1TENpRW1IUXBRWUsxekg3WC1halY4NThlMFFocEE?oc=5",
+    "source": "ファミ通",
+    "published_at": "2027-01-01T11:30:00+09:00",
+    "tags": []
+   },
+   {
+    "title": "画像ページ (4/4) 【FGO】『魔法使いの夜』コラボイベントが1月6日に復刻。劇場版公開や蒼崎橙子の実装記念でついに再開催",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14eXV2SjJ6Ry1GS3NKN1duRGFWOFh2SVRRckpmbWwxVUVJNnFGMVpxMUhWSnVJakktNVJ2ZlNFTEJnMVBHdWNmd0diOGJVVHo2NzM1Wkl2Qi1XVDAwZEJiUTV3OVNzNDQ1Vmc?oc=5",
     "source": "ファミ通",
     "published_at": "2027-01-01T11:30:00+09:00",
     "tags": []
@@ -2917,50 +2962,6 @@
     "source": "電撃オンライン",
     "published_at": "2026-12-31T12:30:00+09:00",
     "tags": []
-   },
-   {
-    "title": "【2027年初売りまとめ】年始はゲーム関連商品がお買い得！ 各ストアの初売り情報を一挙紹介（GAME Watch）",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWENEbE9SQnVsLWRxZVUxd1RqUzFtRUVBeGs3QzdSTXc2RzNWS2NmVWxlc3NGSlpySmVfbWpmTHQ0bWE5QzEyNzl2QTlGTkh1cHUySW9aS2Voek10RHVvWVZCNUtlSEZON3kyOWV4YmpzbFZ2SFhTTXd5N1Z2OGs?oc=5",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-31T12:30:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "年越し＆新年お祝いの運試し♪『空の軌跡 the 2nd』くじのおまけ第2弾は本日17時から。第1弾もお買い忘れなく",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWnY5WE9RM0UzQUptdThPMHllaFdSOHIzSFYxUmtxdjB2X1JHNXV5aHQ3VHpNeDJJWm92MlA2NDZ6ZkM3QlYwT1ZUTEtNTC1Ga2hSc3BFSU5uM043U0Y4RkdsWUZWVHBiemU2QQ?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T12:20:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "「作中に登場するテクノロジーの一部は、1960年代にソ連で実際に進められていた「全国家経済自動化システム」をベースにしている」ソ連一人称ホラー『ASPIS』【開発者インタビュー】",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3AtSUtLX0k2WWdhNTJjQmFRQlJqOWt4ZUdibm5BZTM0VUNtRWR3UXNHQm1aWk44eG1LNDNIbG1oMlBoRmFHYk5SbXNiVS1uaWpYQnhUQVdVejExTjBDTGRHa0ttanQ3QTg4bGtCSmV5SVM1Vk1NSk1iSEdxLWk1QVU5OVRvQdIBggFBVV95cUxOTm9SQ3dORGpsVTNWX3N2dlFVc2gzNGpGTGhLaUwycnhVLTZsQ24yNjZvMjFWWkVmekpIdVo1Tms0OURqSEphWnFlMXlnaUxLeFJFbFcxSmhrc0V5MzVRb0dCbEVXYWR4OTlsYlZBODk3Qy1LTTZ3WmR6MDN6UkxxYk9R?oc=5",
-    "source": "ｄメニューニュース",
-    "published_at": "2026-12-31T12:15:10+09:00",
-    "tags": []
-   },
-   {
-    "title": "アニメ の最新記事",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00NlBMUVQ2blNTc2drV1FIQVFUTU13azBGVmJ3QTREcnhhV2l1RVVYVXpnN0VFTjQ5aVNiazRJLW5mTDZOWmxseHF3RUVlTTJxdkNQMkV0ZTk?oc=5",
-    "source": "ファミ通",
-    "published_at": "2026-12-31T12:10:27+09:00",
-    "tags": []
-   },
-   {
-    "title": "【ディズニープラス】『スター・ウォーズ』初心者にもおすすめの『マンダロリアン』。好きな子にドキドキすると体が浮く!? 超能力バトルと家族愛が熱い韓国ドラマ『ムービング』など【動画サブスク座談会③】",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WLUJwSlBOc0N3NEIyOE9qZEpzTUlkM2ZCWFJWaDNMbXdfQ0tEM0lIMWNmOFpuRkdsbFJpWmM0V2w2czZ6VUF5NHJleElESi1XSTlwMTRiemRnUQ?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T12:10:00+09:00",
-    "tags": []
-   },
-   {
-    "title": "kindleで『ハンター×ハンター』38巻分が35％オフセール。『ワンピース』『スパイファミリー』も安い！",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93aXdoOTQ3OUVfNzlIT1N0RzBNVzZfUGZMZFhkdDZ6ZFNiOTV0Y3NrVVdPeVVoZXR2OG9mbzllOGY4VHJVNTNaa2ZhSi1qa3NfRGxXYnZYMHRVZw?oc=5",
-    "source": "電撃オンライン",
-    "published_at": "2026-12-31T12:05:00+09:00",
-    "tags": [
-     "sale"
-    ]
    }
   ],
   "drama": [
@@ -2999,6 +3000,12 @@
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RS1hlZkVMRkIyYVFkbWEwcnFtT0xWcE9WZ0RuRzlYcWRiRDFGNFVzYjhtb2xsR09qMXZUcUNLUzk0Nk4ySzF1N1dSTE5TdnRK?oc=5",
     "source": "ハリウッド・リポーター・ジャパン",
     "published_at": "2027-01-02T18:40:16+09:00"
+   },
+   {
+    "title": "羊たちの沈黙：映画作品情報・あらすじ・評価",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zLUlmTEh0YW1sTk9mZ3pBRzBvckl0UkMxcTRCOC05U0xETEVhb24yZGhlUXVuQUh4OEI3V2d2U0taMmhxaTVxdWh0QnE?oc=5",
+    "source": "MOVIE WALKER PRESS",
+    "published_at": "2027-01-02T18:28:35+09:00"
    },
    {
     "title": "キム・ジフン×パク・ジュヒョンW主演韓国ドラマ『シゴル アモール』作品情報｜配信情報・キャスト・あらすじ",
@@ -4029,6 +4036,18 @@
   ],
   "local": [
    {
+    "title": "アシカやアザラシが正月風にお出迎え 伊豆・三津シーパラダイスで正月イベント 静岡・沼津市",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMU0wtQnZLWmFmRlpGT3dGeC1wZDVHSElyRkJFbHpEUW5oUDV0X0hKdXBXaFR3TDV4QzVJM2FyUDA1M3ZzQ1hkdy1ORVNrRnpKZzNWeG9IazY5NHJ1WUd0V2pFOXIwcW5udzRGWTVnMA?oc=5",
+    "source": "Excite エキサイト",
+    "published_at": "2027-01-02T23:57:00+09:00"
+   },
+   {
+    "title": "道路の気象影響リスク予測・天気予報",
+    "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBvNjFWcHJTbnpPRGlQNFZ6azUxTTBCc0hlQ0VkU0J5eVF0UWIzb1M2M3o4c2pId3ZQYmc?oc=5",
+    "source": "tenki.jp",
+    "published_at": "2027-01-02T21:27:54+09:00"
+   },
+   {
     "title": "アシカやアザラシが正月風にお出迎え 伊豆・三津シーパラダイスで正月イベント 静岡・沼津市（静岡朝日テレビ）",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aVTN1TWJUQ1hOaXJQVnRvZEJFNVVGWGNkYm5UX2k1MUt2c2lwUFZGNEg3Y1gxeFhoUW1UZ09pLUhJRG9ySnVxVy01U2tIcDJVdEhrS3lTTmRpc0FLT3hORF9jQXl6NXQ0b3M2SHRHTGp3YjF3dGNxS2hfdFZjQnc?oc=5",
     "source": "Yahoo!ニュース",
@@ -4087,6 +4106,12 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fZy1LTFBFTVlFcHN5TjVySFdlcGxsZE5IVEZEaHhXdmlicnFkZ2loMFg5WTM5d0hSekFpX2Y0NHFLQ2FiMmJ1dVNoVFpidw?oc=5",
     "source": "tenki.jp",
     "published_at": "2027-01-02T18:45:44+09:00"
+   },
+   {
+    "title": "静岡県の過去の天気(実況天気・2027年01月01日)",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBibHpoTkFlZE9NWGhCYlhRczZZb1V2cTVKa2ROOWM1aVZxb2tQNVV1Q1Q1bTZkVS1VSVg4QjJBTk0tS2Q3eGwzNXNqelFnZi1ZLVRVZENiUER5QQ?oc=5",
+    "source": "tenki.jp",
+    "published_at": "2027-01-02T18:29:19+09:00"
    },
    {
     "title": "喜ぶ静岡学園イレブン 高校サッカー",
