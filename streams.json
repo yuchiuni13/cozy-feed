@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T23:37:03+09:00",
+  "updated_at": "2027-01-03T00:13:04+09:00",
   "failed": [],
   "channels": [
     {
@@ -190,7 +190,13 @@
       "channel_id": "UCzSi25RJfQNtQzXNYQUAcNA",
       "handle": "@anijyagame",
       "name": "兄者のゲーム事務所",
-      "live": null,
+      "live": {
+        "status": "live",
+        "title": "今日は兄者だ雑談中",
+        "url": "https://www.youtube.com/watch?v=ZMjKQXvLKeM",
+        "started_at": "2027-01-03T00:10:14+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/ZMjKQXvLKeM/mqdefault.jpg"
+      },
       "upcoming": [],
       "videos": [
         {
