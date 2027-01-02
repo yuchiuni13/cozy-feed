@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:10:31+09:00",
+  "updated_at": "2027-01-02T20:06:41+09:00",
   "failed": [],
   "channels": [
     {
@@ -120,14 +120,14 @@
       "channel_id": "UC2GuoutVyegg6PUK88lLpjw",
       "handle": "@norunine",
       "name": "兄者弟者",
-      "live": null,
+      "live": {
+        "status": "live",
+        "title": "#6【Escape the Backrooms】バックルーム脱出ホラー【弟者,メロ,ちん】",
+        "url": "https://www.youtube.com/watch?v=TC_bzgVU5ls",
+        "started_at": "2027-01-02T20:00:10+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/TC_bzgVU5ls/mqdefault.jpg"
+      },
       "upcoming": [
-        {
-          "title": "#6【Escape the Backrooms】バックルーム脱出ホラー【弟者,メロ,ちん】",
-          "url": "https://www.youtube.com/watch?v=TC_bzgVU5ls",
-          "starts_at": "2027-01-02T20:00:00+09:00",
-          "thumbnail_url": "https://i.ytimg.com/vi/TC_bzgVU5ls/mqdefault.jpg"
-        },
         {
           "title": "#2【恐怖夜話 第二夜】古びた純喫茶で語られる三つの怪談【弟者,メロ,ちん】",
           "url": "https://www.youtube.com/watch?v=x5zOeh59xHk",
@@ -310,15 +310,17 @@
       "channel_id": "UCc-PPk-lNe34JaWCcJQCL0g",
       "handle": "@dkomusubi",
       "name": "ドコムスチャンネル",
-      "live": {
-        "status": "live",
-        "title": "編集担当で実の弟「やさしいゾウ」と対談2027",
-        "url": "https://www.youtube.com/watch?v=JoZkl18_S9g",
-        "started_at": "2027-01-02T19:00:09+09:00",
-        "thumbnail_url": "https://i.ytimg.com/vi/JoZkl18_S9g/mqdefault.jpg"
-      },
+      "live": null,
       "upcoming": [],
       "videos": [
+        {
+          "video_id": "JoZkl18_S9g",
+          "title": "編集担当で実の弟「やさしいゾウ」と対談2027",
+          "url": "https://www.youtube.com/watch?v=JoZkl18_S9g",
+          "published_at": "2027-01-02T19:00:09+09:00",
+          "kind": "archive",
+          "thumbnail_url": "https://i.ytimg.com/vi/JoZkl18_S9g/mqdefault.jpg"
+        },
         {
           "video_id": "7lISVOLJD1I",
           "title": "【生放送】2026年を振り返るカウントダウン雑談「ゆくドコくるドコ２０２６」",
@@ -358,14 +360,6 @@
           "published_at": "2026-12-28T05:39:31+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/OZcK_yScdeQ/mqdefault.jpg"
-        },
-        {
-          "video_id": "HGiTHXVLFxY",
-          "title": "【生放送】「陰キャラブコメ インシツマシマシ」実況プレイ",
-          "url": "https://www.youtube.com/watch?v=HGiTHXVLFxY",
-          "published_at": "2026-12-27T22:19:16+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/HGiTHXVLFxY/mqdefault.jpg"
         }
       ]
     }
