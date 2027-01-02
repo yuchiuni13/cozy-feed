@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:16:13+09:00",
+  "updated_at": "2027-01-02T19:10:31+09:00",
   "failed": [],
   "channels": [
     {
@@ -196,15 +196,17 @@
       "channel_id": "UCzSi25RJfQNtQzXNYQUAcNA",
       "handle": "@anijyagame",
       "name": "兄者のゲーム事務所",
-      "live": {
-        "status": "live",
-        "title": "#2【整備工場シミュレーション】兄者 & イェポンの「WORKS: Motorsport Factory」【2BRO.】",
-        "url": "https://www.youtube.com/watch?v=R3azH2kJDGk",
-        "started_at": "2027-01-02T18:00:07+09:00",
-        "thumbnail_url": "https://i.ytimg.com/vi/R3azH2kJDGk/mqdefault.jpg"
-      },
+      "live": null,
       "upcoming": [],
       "videos": [
+        {
+          "video_id": "R3azH2kJDGk",
+          "title": "#2【整備工場シミュレーション】兄者 & イェポンの「WORKS: Motorsport Factory」【2BRO.】",
+          "url": "https://www.youtube.com/watch?v=R3azH2kJDGk",
+          "published_at": "2027-01-02T18:00:07+09:00",
+          "kind": "archive",
+          "thumbnail_url": "https://i.ytimg.com/vi/R3azH2kJDGk/mqdefault.jpg"
+        },
         {
           "video_id": "UeVOKOyA55Y",
           "title": "【ゲーム大会】兄者視点の大晦日年越し生配信【2BRO.】",
@@ -244,14 +246,6 @@
           "published_at": "2026-12-30T17:42:03+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/yRGV3wnsMkg/mqdefault.jpg"
-        },
-        {
-          "video_id": "waxFNH_9OI4",
-          "title": "#7【ARPG】ようこそハクスラの世界へ「THE SLORMANCER」【兄者/2BRO.】",
-          "url": "https://www.youtube.com/watch?v=waxFNH_9OI4",
-          "published_at": "2026-12-30T14:36:33+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/waxFNH_9OI4/mqdefault.jpg"
         }
       ]
     },
@@ -316,15 +310,14 @@
       "channel_id": "UCc-PPk-lNe34JaWCcJQCL0g",
       "handle": "@dkomusubi",
       "name": "ドコムスチャンネル",
-      "live": null,
-      "upcoming": [
-        {
-          "title": "編集担当で実の弟「やさしいゾウ」と対談2027",
-          "url": "https://www.youtube.com/watch?v=JoZkl18_S9g",
-          "starts_at": "2027-01-02T19:00:00+09:00",
-          "thumbnail_url": "https://i.ytimg.com/vi/JoZkl18_S9g/mqdefault.jpg"
-        }
-      ],
+      "live": {
+        "status": "live",
+        "title": "編集担当で実の弟「やさしいゾウ」と対談2027",
+        "url": "https://www.youtube.com/watch?v=JoZkl18_S9g",
+        "started_at": "2027-01-02T19:00:09+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/JoZkl18_S9g/mqdefault.jpg"
+      },
+      "upcoming": [],
       "videos": [
         {
           "video_id": "7lISVOLJD1I",
