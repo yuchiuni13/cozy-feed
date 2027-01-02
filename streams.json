@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:19:47+09:00",
+  "updated_at": "2027-01-02T18:16:13+09:00",
   "failed": [],
   "channels": [
     {
@@ -9,6 +9,14 @@
       "live": null,
       "upcoming": [],
       "videos": [
+        {
+          "video_id": "ljh4llJjbyU",
+          "title": "SANNINSHOWの絶叫集【2026年まとめ】 #shorts",
+          "url": "https://www.youtube.com/watch?v=ljh4llJjbyU",
+          "published_at": "2027-01-02T17:30:28+09:00",
+          "kind": "video",
+          "thumbnail_url": "https://i.ytimg.com/vi/ljh4llJjbyU/mqdefault.jpg"
+        },
         {
           "video_id": "pw8uCNKFHB8",
           "title": "ゴミを漁っただけなのに【Dumpster Gang】",
@@ -48,14 +56,6 @@
           "published_at": "2027-01-01T02:40:36+09:00",
           "kind": "archive",
           "thumbnail_url": "https://i.ytimg.com/vi/wtVk8QCD3l4/mqdefault.jpg"
-        },
-        {
-          "video_id": "HhOR7osj1Rg",
-          "title": "【誰でも参加可】魂の1先！！108人組手！！！【ストリートファイター6】",
-          "url": "https://www.youtube.com/watch?v=HhOR7osj1Rg",
-          "published_at": "2026-12-31T19:56:05+09:00",
-          "kind": "archive",
-          "thumbnail_url": "https://i.ytimg.com/vi/HhOR7osj1Rg/mqdefault.jpg"
         }
       ]
     },
@@ -196,15 +196,14 @@
       "channel_id": "UCzSi25RJfQNtQzXNYQUAcNA",
       "handle": "@anijyagame",
       "name": "兄者のゲーム事務所",
-      "live": null,
-      "upcoming": [
-        {
-          "title": "#2【整備工場シミュレーション】兄者 & イェポンの「WORKS: Motorsport Factory」【2BRO.】",
-          "url": "https://www.youtube.com/watch?v=R3azH2kJDGk",
-          "starts_at": "2027-01-02T18:00:00+09:00",
-          "thumbnail_url": "https://i.ytimg.com/vi/R3azH2kJDGk/mqdefault.jpg"
-        }
-      ],
+      "live": {
+        "status": "live",
+        "title": "#2【整備工場シミュレーション】兄者 & イェポンの「WORKS: Motorsport Factory」【2BRO.】",
+        "url": "https://www.youtube.com/watch?v=R3azH2kJDGk",
+        "started_at": "2027-01-02T18:00:07+09:00",
+        "thumbnail_url": "https://i.ytimg.com/vi/R3azH2kJDGk/mqdefault.jpg"
+      },
+      "upcoming": [],
       "videos": [
         {
           "video_id": "UeVOKOyA55Y",
